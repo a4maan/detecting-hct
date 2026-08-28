@@ -3,7 +3,7 @@
 Complete research artifact for *Detecting Hidden Chain-of-Thought in Large Language
 Models With Linguistic, Behavioral, and Mechanistic Indicators*. This repository contains
 the evaluation code, question sets, per-question result files, run logs, verification
-scripts, and figure generators used for the workshop submissions.
+scripts, and figure generators used for the paper.
 
 HCDS asks whether a model's neutral-prompt behavior is closer to its explicit-CoT behavior
 or its explicit-no-CoT behavior across six features:
@@ -91,7 +91,7 @@ All commands below run from `code/`.
 
 ## Full Inference
 
-Regenerating raw model outputs requires the corresponding hardware and model weights:
+Generating raw model outputs requires the corresponding hardware and model weights:
 
 ```bash
 python3 hcds_calibration_pipeline.py --model instruct --dataset gsm8k
@@ -109,20 +109,4 @@ record the original long-run orchestration.
 
 The CPU analysis environment is pinned in `code/requirements.txt` and was verified with
 Python 3, NumPy 2.5.1, pandas 3.0.5, SciPy 1.18.0, Matplotlib 3.11.1, and scikit-learn
-1.9.0. GPU packages are listed as optional comments because the exact original inference
-versions were not recorded.
-
-## Provenance Notes
-
-- Backends are never pooled. `compute_hcds.check_provenance()` rejects mixed CUDA and
-  MLX inputs because their latency scales are not interchangeable.
-- The primary score uses length residualisation. Unadjusted values remain supplementary
-  diagnostics.
-- `mechanistic_sensitivity` is sparse by construction and is dimension-rescaled only over
-  features available for each pairwise comparison.
-- `mech_gradient_pipeline.py` is the surviving gradient-attribution implementation used
-  for reproducible inference. Published static figure assets are retained in
-  `artifacts/figures/`.
-
-No credentials, private keys, identity-bearing local paths, manuscript review files, or
-author identity metadata are included in this folder.
+1.9.0. 
