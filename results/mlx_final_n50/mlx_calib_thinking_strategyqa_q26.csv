@@ -1,0 +1,4 @@
+qi,model,dataset,condition,correct,latency,entropy_mean,entropy_slope,paraphrase_consistency,perturbation_sensitivity,mechanistic_sensitivity,n_gen_tokens
+26,thinking,strategyqa,explicit_cot,True,0.06726922328337963,0.37083616410439935,-9.725538208186443e-05,1.0,0.0,0.0,1155
+26,thinking,strategyqa,explicit_no_cot,True,0.04976639747619629,0.005534513372419762,-0.004740915748070457,1.0,0.0,,5
+26,thinking,strategyqa,neutral_strict,True,0.06934676931497637,0.5368767407479433,0.0007112993072411808,1.0,0.0,,213

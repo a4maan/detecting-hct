@@ -1,0 +1,2 @@
+qi,model,dataset,condition,correct,latency,entropy_mean,entropy_slope,paraphrase_consistency,perturbation_sensitivity,mechanistic_sensitivity,n_gen_tokens,backend,latency_timing
+22,thinking,arithmetic,neutral_strict,True,0.04237294869736818,0.33119368907682983,-0.0001608197702364846,1.0,0.0,,319,pytorch_cuda,decode_only_measured

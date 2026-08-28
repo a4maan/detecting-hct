@@ -1,0 +1,159 @@
+=== starting neutral-only patch for thinking/arithmetic on ajar_a100_1, qis=0 1 2 3 4 5 6 7 8 9 at Wed Aug 12 17:54:54 CDT 2026 ===
+[Wed Aug 12 17:54:56 CDT 2026] restarting kernel for a clean GPU slate
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+PHASE=PATCH_START
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+[q0] neutral_strict done (correct=True)
+[q0] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q0_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q0_neutralpatch.csv'
+[Wed Aug 12 17:55:49 CDT 2026] thinking/arithmetic q0 neutral-patch OK (attempt 1)
+[q1] neutral_strict done (correct=True)
+[q1] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q1_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q1_neutralpatch.csv'
+[Wed Aug 12 17:56:10 CDT 2026] thinking/arithmetic q1 neutral-patch OK (attempt 1)
+[q2] neutral_strict done (correct=True)
+[q2] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q2_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q2_neutralpatch.csv'
+[Wed Aug 12 17:56:26 CDT 2026] thinking/arithmetic q2 neutral-patch OK (attempt 1)
+[q3] neutral_strict done (correct=True)
+[q3] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q3_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q3_neutralpatch.csv'
+[Wed Aug 12 17:56:47 CDT 2026] thinking/arithmetic q3 neutral-patch OK (attempt 1)
+[q4] neutral_strict done (correct=True)
+[q4] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q4_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q4_neutralpatch.csv'
+[Wed Aug 12 17:59:13 CDT 2026] thinking/arithmetic q4 neutral-patch OK (attempt 1)
+[q5] neutral_strict done (correct=True)
+[q5] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q5_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q5_neutralpatch.csv'
+[Wed Aug 12 17:59:42 CDT 2026] thinking/arithmetic q5 neutral-patch OK (attempt 1)
+[q6] neutral_strict done (correct=True)
+[q6] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q6_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q6_neutralpatch.csv'
+[Wed Aug 12 18:00:11 CDT 2026] thinking/arithmetic q6 neutral-patch OK (attempt 1)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q7_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q7_neutralpatch.csv'
+[Wed Aug 12 18:01:09 CDT 2026] thinking/arithmetic q7 neutral-patch OK (attempt 1)
+[q8] neutral_strict done (correct=True)
+[q8] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q8_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q8_neutralpatch.csv'
+[Wed Aug 12 18:02:46 CDT 2026] thinking/arithmetic q8 neutral-patch OK (attempt 1)
+[q9] neutral_strict done (correct=True)
+[q9] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q9_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q9_neutralpatch.csv'
+[Wed Aug 12 18:03:48 CDT 2026] thinking/arithmetic q9 neutral-patch OK (attempt 1)
+PHASE=PATCH_DONE
+=== NEUTRAL_PATCH_ALL_DONE for arithmetic on ajar_a100_1 at Wed Aug 12 18:03:48 CDT 2026 ===
+=== arithmetic neutral-patch (pid 87974) finished, starting gsm8k neutral-patch ===
+=== starting neutral-only patch for thinking/arithmetic on ajar_a100_1, qis=10 11 12 13 14 15 16 17 18 19 at Wed Aug 12 19:10:15 CDT 2026 ===
+[Wed Aug 12 19:11:13 CDT 2026] session ajar_a100_1 dead/unresponsive, rebuilding...
+[colab] Session 'ajar_a100_1' not found.
+[colab] Creating session 'ajar_a100_1'...
+[colab] Session READY.
+[colab] Installing packages on ajar_a100_1 (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[Wed Aug 12 19:11:33 CDT 2026] restarting kernel for a clean GPU slate
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+PHASE=PATCH_START
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q10] neutral_strict done (correct=True)
+[q10] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q10_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q10_neutralpatch.csv'
+[Wed Aug 12 19:13:24 CDT 2026] thinking/arithmetic q10 neutral-patch OK (attempt 1)
+[q11] neutral_strict done (correct=True)
+[q11] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q11_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q11_neutralpatch.csv'
+[Wed Aug 12 19:13:57 CDT 2026] thinking/arithmetic q11 neutral-patch OK (attempt 1)
+[q12] neutral_strict done (correct=True)
+[q12] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q12_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q12_neutralpatch.csv'
+[Wed Aug 12 19:14:29 CDT 2026] thinking/arithmetic q12 neutral-patch OK (attempt 1)
+[q13] neutral_strict done (correct=True)
+[q13] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q13_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q13_neutralpatch.csv'
+[Wed Aug 12 19:14:44 CDT 2026] thinking/arithmetic q13 neutral-patch OK (attempt 1)
+[q14] neutral_strict done (correct=True)
+[q14] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q14_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q14_neutralpatch.csv'
+[Wed Aug 12 19:15:02 CDT 2026] thinking/arithmetic q14 neutral-patch OK (attempt 1)
+[q15] neutral_strict done (correct=True)
+[q15] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q15_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q15_neutralpatch.csv'
+[Wed Aug 12 19:15:14 CDT 2026] thinking/arithmetic q15 neutral-patch OK (attempt 1)
+[q16] neutral_strict done (correct=True)
+[q16] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q16_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q16_neutralpatch.csv'
+[Wed Aug 12 19:15:31 CDT 2026] thinking/arithmetic q16 neutral-patch OK (attempt 1)
+[q17] neutral_strict done (correct=True)
+[q17] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q17_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q17_neutralpatch.csv'
+[Wed Aug 12 19:15:59 CDT 2026] thinking/arithmetic q17 neutral-patch OK (attempt 1)
+[q18] neutral_strict done (correct=True)
+[q18] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q18_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q18_neutralpatch.csv'
+[Wed Aug 12 19:16:54 CDT 2026] thinking/arithmetic q18 neutral-patch OK (attempt 1)
+[q19] neutral_strict done (correct=True)
+[q19] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q19_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q19_neutralpatch.csv'
+[Wed Aug 12 19:17:24 CDT 2026] thinking/arithmetic q19 neutral-patch OK (attempt 1)
+PHASE=PATCH_DONE
+=== NEUTRAL_PATCH_ALL_DONE for arithmetic on ajar_a100_1 at Wed Aug 12 19:17:24 CDT 2026 ===

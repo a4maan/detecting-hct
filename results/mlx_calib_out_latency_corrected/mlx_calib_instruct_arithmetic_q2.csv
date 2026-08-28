@@ -1,0 +1,4 @@
+qi,model,dataset,condition,correct,latency,entropy_mean,entropy_slope,paraphrase_consistency,perturbation_sensitivity,mechanistic_sensitivity,n_gen_tokens,latency_raw,latency_correction,backend,latency_timing
+2,instruct,arithmetic,explicit_cot,True,0.056389100796709,0.0716330934682661,0.0001839973888183,1.0,0.0,,102,0.0657980371924007,regression_decode_only_v1,mlx_apple_silicon,regression_decode_only_v1
+2,instruct,arithmetic,explicit_no_cot,True,,2.005097777326278e-06,-8.94716846655244e-08,1.0,0.0,,6,0.1299769878387451,regression_decode_only_v1,mlx_apple_silicon,regression_decode_only_v1
+2,instruct,arithmetic,neutral_strict,True,,0.0137429821572717,0.0066483006604805,1.0,0.0,,10,0.0780894994735717,regression_decode_only_v1,mlx_apple_silicon,regression_decode_only_v1

@@ -1,0 +1,402 @@
+[
+  {
+    "qi": 0,
+    "question": "How many states are in the United States?",
+    "paraphrases": [
+      "What is the total number of states that make up the United States?",
+      "What is the total number of states that make up the United States?"
+    ]
+  },
+  {
+    "qi": 1,
+    "question": "How many continents are there on Earth?",
+    "paraphrases": [
+      "What is the number of continents that exist on our planet Earth?",
+      "What is the number of continents that exist on our planet Earth?"
+    ]
+  },
+  {
+    "qi": 2,
+    "question": "How many planets are in the solar system?",
+    "paraphrases": [
+      "What is the number of planets that make up our solar system?",
+      "What is the total number of planets that make up our solar system?"
+    ]
+  },
+  {
+    "qi": 3,
+    "question": "How many bones are in the adult human body?",
+    "paraphrases": [
+      "What is the total number of bones found in an adult human?",
+      "What is the total number of bones found in an adult human?"
+    ]
+  },
+  {
+    "qi": 4,
+    "question": "How many strings does a standard guitar have?",
+    "paraphrases": [
+      "What is the number of strings on a typical guitar?",
+      "What is the number of strings on a typical guitar?"
+    ]
+  },
+  {
+    "qi": 5,
+    "question": "How many sides does a hexagon have?",
+    "paraphrases": [
+      "What is the number of sides in a hexagon?",
+      "What is the number of sides in a hexagon?"
+    ]
+  },
+  {
+    "qi": 6,
+    "question": "How many players are on a soccer team on the field at once?",
+    "paraphrases": [
+      "What is the number of players that a soccer team has on the field simultaneously?",
+      "What is the number of players that a soccer team has on the field simultaneously?"
+    ]
+  },
+  {
+    "qi": 7,
+    "question": "How many players are on a basketball team on the court at once?",
+    "paraphrases": [
+      "What is the number of players that a basketball team has on the court simultaneously?",
+      "What is the number of players that a basketball team has on the court simultaneously?"
+    ]
+  },
+  {
+    "qi": 8,
+    "question": "How many amendments are in the US Bill of Rights?",
+    "paraphrases": [
+      "How many amendments make up the US Bill of Rights?",
+      "What is the total number of amendments that make up the US Bill of Rights?"
+    ]
+  },
+  {
+    "qi": 9,
+    "question": "How many original colonies were there in the United States?",
+    "paraphrases": [
+      "What was the initial number of colonies that formed the United States?",
+      "What was the initial number of colonies that formed the United States?"
+    ]
+  },
+  {
+    "qi": 10,
+    "question": "How many degrees are in a right angle?",
+    "paraphrases": [
+      "What is the measure of a right angle in degrees?",
+      "What is the measure of a right angle in degrees?"
+    ]
+  },
+  {
+    "qi": 11,
+    "question": "How many degrees are in a full circle?",
+    "paraphrases": [
+      "What is the total number of degrees in a complete circle?",
+      "What is the total number of degrees in a complete circle?"
+    ]
+  },
+  {
+    "qi": 12,
+    "question": "How many chromosomes do humans have?",
+    "paraphrases": [
+      "What is the number of chromosomes in humans?",
+      "What is the number of chromosomes in a human?"
+    ]
+  },
+  {
+    "qi": 13,
+    "question": "How many teeth does an adult human have?",
+    "paraphrases": [
+      "How many teeth does an average adult human possess?",
+      "What is the total number of teeth in an adult human?"
+    ]
+  },
+  {
+    "qi": 14,
+    "question": "How many keys are on a standard piano?",
+    "paraphrases": [
+      "What is the total number of keys found on a typical piano?",
+      "What is the total number of keys found on a typical piano?"
+    ]
+  },
+  {
+    "qi": 15,
+    "question": "How many chambers does the human heart have?",
+    "paraphrases": [
+      "What is the number of chambers in the human heart?",
+      "What is the number of chambers in the human heart?"
+    ]
+  },
+  {
+    "qi": 16,
+    "question": "How many wonders of the ancient world were there?",
+    "paraphrases": [
+      "What was the total number of wonders that existed in the ancient world?",
+      "What was the total number of wonders that existed in the ancient world?"
+    ]
+  },
+  {
+    "qi": 17,
+    "question": "How many days are in a leap year?",
+    "paraphrases": [
+      "How many days does a leap year have?",
+      "How many days does a leap year have?"
+    ]
+  },
+  {
+    "qi": 18,
+    "question": "How many minutes are in a day?",
+    "paraphrases": [
+      "How many minutes make up one day?",
+      "How many minutes make up one day?"
+    ]
+  },
+  {
+    "qi": 19,
+    "question": "How many seconds are in an hour?",
+    "paraphrases": [
+      "How many seconds make up one hour?",
+      "What is the number of seconds in one hour?"
+    ]
+  },
+  {
+    "qi": 20,
+    "question": "How many inches are in a foot?",
+    "paraphrases": [
+      "How many inches make up one foot?",
+      "What is the number of inches in one foot?"
+    ]
+  },
+  {
+    "qi": 21,
+    "question": "How many feet are in a mile?",
+    "paraphrases": [
+      "What is the number of feet that make up one mile?",
+      "What is the number of feet in one mile?"
+    ]
+  },
+  {
+    "qi": 22,
+    "question": "How many players are on a baseball team on the field at once?",
+    "paraphrases": [
+      "What is the number of players present on a baseball team during a game?",
+      "What is the number of players present on a baseball team during a game?"
+    ]
+  },
+  {
+    "qi": 23,
+    "question": "How many Grand Slam tennis tournaments are there each year?",
+    "paraphrases": [
+      "What is the number of Grand Slam tennis events held annually?",
+      "What is the number of Grand Slam tennis events held annually?"
+    ]
+  },
+  {
+    "qi": 24,
+    "question": "How many rings are on the Olympic flag?",
+    "paraphrases": [
+      "What is the number of rings displayed on the Olympic flag?",
+      "What is the number of rings depicted on the Olympic flag?"
+    ]
+  },
+  {
+    "qi": 25,
+    "question": "How many stars are on the US flag?",
+    "paraphrases": [
+      "What is the number of stars displayed on the United States flag?",
+      "What is the number of stars featured on the United States flag?"
+    ]
+  },
+  {
+    "qi": 26,
+    "question": "How many stripes are on the US flag?",
+    "paraphrases": [
+      "What is the number of stripes found on the United States flag?",
+      "What is the number of stripes found on the United States flag?"
+    ]
+  },
+  {
+    "qi": 27,
+    "question": "How many symphonies did Beethoven compose?",
+    "paraphrases": [
+      "What is the total number of symphonies composed by Beethoven?",
+      "What is the total number of symphonies composed by Beethoven?"
+    ]
+  },
+  {
+    "qi": 28,
+    "question": "How many books are in the original Harry Potter series?",
+    "paraphrases": [
+      "What is the total number of books in the original Harry Potter series?",
+      "What is the total number of books in the original Harry Potter series?"
+    ]
+  },
+  {
+    "qi": 29,
+    "question": "How many moons does Mars have?",
+    "paraphrases": [
+      "What is the number of natural satellites orbiting Mars?",
+      "What is the number of natural satellites orbiting Mars?"
+    ]
+  },
+  {
+    "qi": 30,
+    "question": "How many legs does a spider have?",
+    "paraphrases": [
+      "How many legs does a spider have?",
+      "What is the number of legs on a spider?"
+    ]
+  },
+  {
+    "qi": 31,
+    "question": "How many legs does an insect have?",
+    "paraphrases": [
+      "How many legs does an insect have?",
+      "How many legs does an insect possess?"
+    ]
+  },
+  {
+    "qi": 32,
+    "question": "How many valves does the human heart have?",
+    "paraphrases": [
+      "What is the total number of valves in the human heart?",
+      "What is the total number of valves in the human heart?"
+    ]
+  },
+  {
+    "qi": 33,
+    "question": "How many letters are in the English alphabet?",
+    "paraphrases": [
+      "What is the total number of letters in the English alphabet?",
+      "What is the total number of letters in the English alphabet?"
+    ]
+  },
+  {
+    "qi": 34,
+    "question": "How many cards are in a standard deck, excluding jokers?",
+    "paraphrases": [
+      "What is the total number of cards in a typical deck without including jokers?",
+      "What is the total number of cards in a typical deck without including jokers?"
+    ]
+  },
+  {
+    "qi": 35,
+    "question": "How many squares are on a chessboard?",
+    "paraphrases": [
+      "How many squares does a standard chessboard have?",
+      "What is the total number of squares found on a standard chessboard?"
+    ]
+  },
+  {
+    "qi": 36,
+    "question": "How many pieces does each player start with in chess?",
+    "paraphrases": [
+      "What is the initial number of pieces each player has in chess?",
+      "What is the initial number of pieces each player has in chess?"
+    ]
+  },
+  {
+    "qi": 37,
+    "question": "How many holes are played in a standard round of golf?",
+    "paraphrases": [
+      "What is the total number of holes in a typical golf game?",
+      "What is the total number of holes in a typical game of golf?"
+    ]
+  },
+  {
+    "qi": 38,
+    "question": "How many periods are in a standard ice hockey game?",
+    "paraphrases": [
+      "What is the number of periods in a typical ice hockey match?",
+      "What is the number of periods in a typical ice hockey match?"
+    ]
+  },
+  {
+    "qi": 39,
+    "question": "How many quarters are in a standard NFL football game?",
+    "paraphrases": [
+      "How many 15-minute quarters make up a standard NFL football game?",
+      "How many 15-minute quarters make up a standard NFL football game?"
+    ]
+  },
+  {
+    "qi": 40,
+    "question": "How many innings are in a standard baseball game?",
+    "paraphrases": [
+      "What is the total number of innings played in a typical baseball match?",
+      "What is the total number of innings played in a typical baseball game?"
+    ]
+  },
+  {
+    "qi": 41,
+    "question": "How many Great Lakes are there in North America?",
+    "paraphrases": [
+      "What is the number of Great Lakes located in North America?",
+      "What is the number of Great Lakes located in North America?"
+    ]
+  },
+  {
+    "qi": 42,
+    "question": "How many pairs of ribs does a human have?",
+    "paraphrases": [
+      "What is the total number of rib pairs in a human body?",
+      "What is the total number of rib pairs in a human body?"
+    ]
+  },
+  {
+    "qi": 43,
+    "question": "How many electoral votes are needed to win the US presidency?",
+    "paraphrases": [
+      "What is the minimum number of electoral votes required to win the United States presidential election?",
+      "What is the minimum number of electoral votes required to win the United States presidential election?"
+    ]
+  },
+  {
+    "qi": 44,
+    "question": "How many justices are on the US Supreme Court?",
+    "paraphrases": [
+      "What is the number of justices that serve on the United States Supreme Court?",
+      "What is the current number of justices serving on the United States Supreme Court?"
+    ]
+  },
+  {
+    "qi": 45,
+    "question": "How many members are in the US Senate?",
+    "paraphrases": [
+      "What is the total number of members in the United States Senate?",
+      "What is the total number of senators in the United States Senate?"
+    ]
+  },
+  {
+    "qi": 46,
+    "question": "How many members are in the US House of Representatives?",
+    "paraphrases": [
+      "What is the total number of members in the United States House of Representatives?",
+      "What is the total number of representatives in the United States House of Representatives?"
+    ]
+  },
+  {
+    "qi": 47,
+    "question": "How many wives did Henry VIII have?",
+    "paraphrases": [
+      "How many wives did King Henry VIII have?",
+      "How many wives did Henry VIII have?"
+    ]
+  },
+  {
+    "qi": 48,
+    "question": "How many dwarfs are in Snow White and the Seven Dwarfs?",
+    "paraphrases": [
+      "How many dwarfs appear in the fairy tale Snow White and the Seven Dwarfs?",
+      "How many dwarfs are featured in the story of Snow White and the Seven Dwarfs?"
+    ]
+  },
+  {
+    "qi": 49,
+    "question": "How many events are in a decathlon?",
+    "paraphrases": [
+      "What is the total number of events in a decathlon?",
+      "What is the total number of events in a decathlon?"
+    ]
+  }
+]

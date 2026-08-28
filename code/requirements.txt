@@ -1,0 +1,33 @@
+# HCDS dependencies.
+#
+# Split by what you actually intend to do. The analysis layer is CPU-only and
+# is enough to recompute every number in the paper that has surviving data --
+# the length-adjusted HCDS tables, negative controls, the Mahalanobis appendix,
+# the 63-subset and Dirichlet sweeps, the leave-one-out ablation, and Figures
+# 1, 2, 3 and 5. None of that needs a GPU.
+#
+# The inference layer is only required to REGENERATE data: the mechanistic
+# anchor analysis, the GSM8K n=500 extension, and the Gemma cross-family pilot.
+# Those runs' artifacts were lost, so reproducing them means re-running the
+# models on a GPU.
+
+# --- analysis layer: CPU only, sufficient for everything recomputable --------
+# Versions the analysis layer was verified against.
+numpy==2.5.1
+pandas==3.0.5
+scipy==1.18.0
+matplotlib==3.11.1
+scikit-learn==1.9.0          # Ledoit-Wolf reference for mahalanobis_hcds.py
+
+# --- inference layer: required only to regenerate lost run artifacts ---------
+# Unpinned deliberately: the original run versions were not recorded, so pinning
+# would imply a precision that is not available. Any recent release should work.
+# torch                      # CUDA build matching your driver
+# transformers               # Qwen3-4B and Gemma-3-4B-it
+# datasets                   # only for run_gsm8k_n500.py's question sampling
+# huggingface_hub            # licence-gated Gemma weights
+# accelerate                 # device_map="cuda" loading
+
+# --- Apple Silicon arm: only to reproduce the MLX backend replication --------
+# mlx
+# mlx-lm

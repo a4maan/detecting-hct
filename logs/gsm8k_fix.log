@@ -1,0 +1,45 @@
+Loading Thinking model...
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q27] explicit_cot done (correct=False)
+[q27] explicit_no_cot done (correct=False)
+[q27] neutral_strict done (correct=False)
+[q27] QUESTION_DONE
+Thinking q27 redone
+Loading Instruct model...
+Loading Qwen/Qwen3-4B-Instruct-2507 ...
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.38k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/238 [00:00<?, ?B/s]
+[q48] explicit_cot done (correct=False)
+[q48] explicit_no_cot done (correct=False)
+[q48] neutral_strict done (correct=False)
+[q48] QUESTION_DONE
+Instruct q48 redone
+GSM8K_FIX_DONE

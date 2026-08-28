@@ -1,0 +1,23 @@
+============================================================================================
+63-SUBSET SWEEP  (length-residualised)   vs   PUBLISHED tab:sensitivity
+============================================================================================
+arm    dataset     model      subsets             % positive           % sig positive
+--------------------------------------------------------------------------------------------
+CUDA   gsm8k       instruct        63     96.8  pub  96.8   +0.0      84.1  pub  84.1   +0.0
+CUDA   gsm8k       thinking        63     95.2  pub  95.2   +0.0      87.3  pub  87.3   +0.0
+CUDA   strategyqa  instruct        63     88.9  pub  88.9   -0.0       0.0  pub   0.0   +0.0
+CUDA   strategyqa  thinking        63     88.9  pub  88.9   -0.0      52.4  pub  52.4   -0.0
+
+MLX    gsm8k       instruct        63     98.4  pub  98.4   +0.0      88.9  pub  88.9   -0.0
+MLX    gsm8k       thinking        63     95.2  pub  95.2   +0.0      90.5  pub  90.5   -0.0
+MLX    strategyqa  instruct        63     28.6  pub  28.6   -0.0       0.0  pub   0.0   +0.0
+MLX    strategyqa  thinking        63     92.1  pub  92.1   -0.0      57.1  pub  57.1   +0.0
+
+============================================================================================
+DIRICHLET(1,...,1) CONTINUOUS WEIGHT SWEEP  --  CUDA GSM8K, 10,000 draws
+Published: Instruct positive >98%, significant >90%; Thinking positive >94%, significant >84%
+============================================================================================
+model        draws   % positive   % sig positive    equal-weight anchor
+--------------------------------------------------------------------------------------------
+instruct     10000        100.0             98.2        1.410  (paper +1.41)
+thinking     10000        100.0             99.0        1.872  (paper +1.87)

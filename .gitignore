@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+colabenv/
+.ipynb_checkpoints/
+
+# LaTeX intermediates
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.log.bak
+
+# NOTE: run logs under logs/ are deliberately tracked as research artifacts.
+# Only LaTeX .log files are noise; they live beside .tex files.
+paper/**/*.log
+
+# Office / OS cruft
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Editors
+.vscode/
+.idea/

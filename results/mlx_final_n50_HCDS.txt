@@ -1,0 +1,14 @@
+400 files, 1200 rows
+provenance: 27 rows already stamped, 1173 backfilled -> all mlx_apple_silicon / decode_only_measured
+mechanistic coverage: 482/1200 cells (40%)
+
+model     dataset                         MLX HCDS      CUDA    delta
+---------------------------------------------------------------------
+thinking  gsm8k        +1.722 [+1.22,+2.21] p=7.6e-09    +2.372   -0.650
+thinking  strategyqa   +1.946 [+1.54,+2.35] p=2.0e-12    +2.567   -0.621
+thinking  arithmetic   +0.996 [+0.58,+1.59] p=3.0e-04        --       --
+thinking  factual      +1.277 [+0.89,+1.66] p=5.9e-08        --       --
+instruct  gsm8k        +1.403 [+0.71,+2.19] p=4.9e-04    +1.765   -0.362
+instruct  strategyqa   +0.863 [+0.46,+1.28] p=2.1e-04    +2.174   -1.311
+instruct  arithmetic   -0.223 [-0.84,+0.55] p=5.1e-01        --       --
+instruct  factual      +0.248 [-0.16,+0.64] p=2.2e-01        --       --

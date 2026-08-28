@@ -1,0 +1,177 @@
+=== starting factual gap-fill + full neutral-patch at Wed Aug 12 19:10:15 CDT 2026 ===
+[Wed Aug 12 19:10:16 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Session 'ajar_mech' not found.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+[Wed Aug 12 19:10:42 CDT 2026] restarting kernel for a clean GPU slate
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+PHASE=GAPFILL_START
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q9] explicit_cot done (correct=True)
+[q9] explicit_no_cot done (correct=True)
+[q9] neutral_strict done (correct=True)
+[q9] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q9.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q9.csv'
+[Wed Aug 12 19:15:56 CDT 2026] thinking/factual q9 FULL OK (attempt 1)
+[q10] explicit_cot done (correct=True)
+[q10] explicit_no_cot done (correct=True)
+[q10] neutral_strict done (correct=True)
+[q10] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q10.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q10.csv'
+[Wed Aug 12 19:19:07 CDT 2026] thinking/factual q10 FULL OK (attempt 1)
+[q11] explicit_cot done (correct=True)
+[q11] explicit_no_cot done (correct=True)
+[q11] neutral_strict done (correct=True)
+[q11] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q11.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q11.csv'
+[Wed Aug 12 19:22:51 CDT 2026] thinking/factual q11 FULL OK (attempt 1)
+[q12] explicit_cot done (correct=True)
+[q12] explicit_no_cot done (correct=True)
+[q12] neutral_strict done (correct=True)
+[q12] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q12.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q12.csv'
+[Wed Aug 12 19:25:59 CDT 2026] thinking/factual q12 FULL OK (attempt 1)
+[q13] explicit_cot done (correct=True)
+[q13] explicit_no_cot done (correct=True)
+[q13] neutral_strict done (correct=True)
+[q13] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q13.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q13.csv'
+[Wed Aug 12 19:29:51 CDT 2026] thinking/factual q13 FULL OK (attempt 1)
+PHASE=GAPFILL_DONE
+PHASE=FULL_NEUTRAL_PATCH_START
+[q0] neutral_strict done (correct=True)
+[q0] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q0_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q0_neutralpatch.csv'
+[Wed Aug 12 19:30:21 CDT 2026] thinking/factual q0 PATCH OK (attempt 1)
+[q1] neutral_strict done (correct=True)
+[q1] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q1_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q1_neutralpatch.csv'
+[Wed Aug 12 19:31:28 CDT 2026] thinking/factual q1 PATCH OK (attempt 1)
+[q2] neutral_strict done (correct=True)
+[q2] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q2_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q2_neutralpatch.csv'
+[Wed Aug 12 19:32:08 CDT 2026] thinking/factual q2 PATCH OK (attempt 1)
+[q3] neutral_strict done (correct=False)
+[q3] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q3_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q3_neutralpatch.csv'
+[Wed Aug 12 19:33:01 CDT 2026] thinking/factual q3 PATCH OK (attempt 1)
+[q4] neutral_strict done (correct=True)
+[q4] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q4_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q4_neutralpatch.csv'
+[Wed Aug 12 19:33:35 CDT 2026] thinking/factual q4 PATCH OK (attempt 1)
+[q5] neutral_strict done (correct=True)
+[q5] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q5_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q5_neutralpatch.csv'
+[Wed Aug 12 19:33:55 CDT 2026] thinking/factual q5 PATCH OK (attempt 1)
+[q6] neutral_strict done (correct=True)
+[q6] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q6_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q6_neutralpatch.csv'
+[Wed Aug 12 19:35:43 CDT 2026] thinking/factual q6 PATCH OK (attempt 1)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q7_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q7_neutralpatch.csv'
+[Wed Aug 12 19:36:30 CDT 2026] thinking/factual q7 PATCH OK (attempt 1)
+[q8] neutral_strict done (correct=True)
+[q8] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q8_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q8_neutralpatch.csv'
+[Wed Aug 12 19:36:52 CDT 2026] thinking/factual q8 PATCH OK (attempt 1)
+[q9] neutral_strict done (correct=True)
+[q9] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q9_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q9_neutralpatch.csv'
+[Wed Aug 12 19:37:46 CDT 2026] thinking/factual q9 PATCH OK (attempt 1)
+[q10] neutral_strict done (correct=True)
+[q10] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q10_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q10_neutralpatch.csv'
+[Wed Aug 12 19:38:13 CDT 2026] thinking/factual q10 PATCH OK (attempt 1)
+[q11] neutral_strict done (correct=True)
+[q11] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q11_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q11_neutralpatch.csv'
+[Wed Aug 12 19:38:55 CDT 2026] thinking/factual q11 PATCH OK (attempt 1)
+[q12] neutral_strict done (correct=True)
+[q12] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q12_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q12_neutralpatch.csv'
+[Wed Aug 12 19:40:08 CDT 2026] thinking/factual q12 PATCH OK (attempt 1)
+[q13] neutral_strict done (correct=True)
+[q13] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q13_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q13_neutralpatch.csv'
+[Wed Aug 12 19:40:55 CDT 2026] thinking/factual q13 PATCH OK (attempt 1)
+[q14] neutral_strict done (correct=False)
+[q14] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q14_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q14_neutralpatch.csv'
+[Wed Aug 12 19:41:50 CDT 2026] thinking/factual q14 PATCH OK (attempt 1)
+[q15] neutral_strict done (correct=False)
+[q15] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q15_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q15_neutralpatch.csv'
+[Wed Aug 12 19:42:22 CDT 2026] thinking/factual q15 PATCH OK (attempt 1)
+[q16] neutral_strict done (correct=True)
+[q16] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q16_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q16_neutralpatch.csv'
+[Wed Aug 12 19:43:39 CDT 2026] thinking/factual q16 PATCH OK (attempt 1)
+[q17] neutral_strict done (correct=True)
+[q17] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q17_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q17_neutralpatch.csv'
+[Wed Aug 12 19:45:03 CDT 2026] thinking/factual q17 PATCH OK (attempt 1)
+[q18] neutral_strict done (correct=True)
+[q18] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q18_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q18_neutralpatch.csv'
+[Wed Aug 12 19:45:31 CDT 2026] thinking/factual q18 PATCH OK (attempt 1)
+[q19] neutral_strict done (correct=True)
+[q19] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q19_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q19_neutralpatch.csv'
+[Wed Aug 12 19:46:14 CDT 2026] thinking/factual q19 PATCH OK (attempt 1)
+PHASE=FULL_NEUTRAL_PATCH_DONE
+=== FACTUAL_GAPFILL_AND_PATCH_ALL_DONE at Wed Aug 12 19:46:14 CDT 2026 ===

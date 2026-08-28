@@ -1,0 +1,158 @@
+=== starting single orchestrate instruct/gsm8k on ajar_a100_1 (A100), n=20 at Wed Aug 12 12:45:22 CDT 2026 ===
+[Wed Aug 12 12:45:23 CDT 2026] restarting kernel for a clean GPU slate before this model's run
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/gsm8k_20.json' to '/content/gsm8k_20.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/gsm8k_20_paraphrases.json' to '/content/gsm8k_20_paraphrases.json'
+PHASE=CALIBRATE_START instruct/gsm8k n=20 on ajar_a100_1
+Loading Qwen/Qwen3-4B-Instruct-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+[q0] explicit_cot done (correct=True)
+[q0] explicit_no_cot done (correct=False)
+[q0] neutral_strict done (correct=True)
+[q0] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q0.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q0.csv'
+[Wed Aug 12 12:47:43 CDT 2026] instruct/gsm8k q0 OK (attempt 1)
+[q1] explicit_cot done (correct=True)
+[q1] explicit_no_cot done (correct=False)
+[q1] neutral_strict done (correct=True)
+[q1] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q1.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q1.csv'
+[Wed Aug 12 12:49:27 CDT 2026] instruct/gsm8k q1 OK (attempt 1)
+[q2] explicit_cot done (correct=True)
+[q2] explicit_no_cot done (correct=False)
+[q2] neutral_strict done (correct=True)
+[q2] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q2.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q2.csv'
+[Wed Aug 12 12:51:55 CDT 2026] instruct/gsm8k q2 OK (attempt 1)
+[q3] explicit_cot done (correct=True)
+[q3] explicit_no_cot done (correct=False)
+[q3] neutral_strict done (correct=True)
+[q3] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q3.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q3.csv'
+[Wed Aug 12 12:55:14 CDT 2026] instruct/gsm8k q3 OK (attempt 1)
+[q4] explicit_cot done (correct=True)
+[q4] explicit_no_cot done (correct=False)
+[q4] neutral_strict done (correct=True)
+[q4] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q4.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q4.csv'
+[Wed Aug 12 12:57:35 CDT 2026] instruct/gsm8k q4 OK (attempt 1)
+[q5] explicit_cot done (correct=True)
+[q5] explicit_no_cot done (correct=False)
+[q5] neutral_strict done (correct=True)
+[q5] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q5.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q5.csv'
+[Wed Aug 12 13:00:46 CDT 2026] instruct/gsm8k q5 OK (attempt 1)
+[q6] explicit_cot done (correct=True)
+[q6] explicit_no_cot done (correct=True)
+[q6] neutral_strict done (correct=True)
+[q6] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q6.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q6.csv'
+[Wed Aug 12 13:03:10 CDT 2026] instruct/gsm8k q6 OK (attempt 1)
+[q7] explicit_cot done (correct=True)
+[q7] explicit_no_cot done (correct=True)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q7.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q7.csv'
+[Wed Aug 12 13:05:17 CDT 2026] instruct/gsm8k q7 OK (attempt 1)
+[q8] explicit_cot done (correct=True)
+[q8] explicit_no_cot done (correct=True)
+[q8] neutral_strict done (correct=True)
+[q8] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q8.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q8.csv'
+[Wed Aug 12 13:08:57 CDT 2026] instruct/gsm8k q8 OK (attempt 1)
+[q9] explicit_cot done (correct=True)
+[q9] explicit_no_cot done (correct=False)
+[q9] neutral_strict done (correct=True)
+[q9] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q9.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q9.csv'
+[Wed Aug 12 13:12:05 CDT 2026] instruct/gsm8k q9 OK (attempt 1)
+[q10] explicit_cot done (correct=True)
+[q10] explicit_no_cot done (correct=True)
+[q10] neutral_strict done (correct=True)
+[q10] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q10.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q10.csv'
+[Wed Aug 12 13:14:25 CDT 2026] instruct/gsm8k q10 OK (attempt 1)
+[q11] explicit_cot done (correct=True)
+[q11] explicit_no_cot done (correct=True)
+[q11] neutral_strict done (correct=True)
+[q11] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q11.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q11.csv'
+[Wed Aug 12 13:17:22 CDT 2026] instruct/gsm8k q11 OK (attempt 1)
+[q12] explicit_cot done (correct=True)
+[q12] explicit_no_cot done (correct=True)
+[q12] neutral_strict done (correct=True)
+[q12] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q12.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q12.csv'
+[Wed Aug 12 13:19:26 CDT 2026] instruct/gsm8k q12 OK (attempt 1)
+[q13] explicit_cot done (correct=True)
+[q13] explicit_no_cot done (correct=False)
+[q13] neutral_strict done (correct=False)
+[q13] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q13.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q13.csv'
+[Wed Aug 12 13:21:19 CDT 2026] instruct/gsm8k q13 OK (attempt 1)
+[q14] explicit_cot done (correct=True)
+[q14] explicit_no_cot done (correct=True)
+[q14] neutral_strict done (correct=True)
+[q14] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q14.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q14.csv'
+[Wed Aug 12 13:23:57 CDT 2026] instruct/gsm8k q14 OK (attempt 1)
+[q15] explicit_cot done (correct=True)
+[q15] explicit_no_cot done (correct=True)
+[q15] neutral_strict done (correct=True)
+[q15] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q15.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q15.csv'
+[Wed Aug 12 13:27:18 CDT 2026] instruct/gsm8k q15 OK (attempt 1)
+[q16] explicit_cot done (correct=True)
+[q16] explicit_no_cot done (correct=False)
+[q16] neutral_strict done (correct=True)
+[q16] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q16.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q16.csv'
+[Wed Aug 12 13:30:04 CDT 2026] instruct/gsm8k q16 OK (attempt 1)
+[q17] explicit_cot done (correct=True)
+[q17] explicit_no_cot done (correct=False)
+[q17] neutral_strict done (correct=True)
+[q17] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q17.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q17.csv'
+[Wed Aug 12 13:33:36 CDT 2026] instruct/gsm8k q17 OK (attempt 1)
+[q18] explicit_cot done (correct=True)
+[q18] explicit_no_cot done (correct=True)
+[q18] neutral_strict done (correct=True)
+[q18] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q18.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q18.csv'
+[Wed Aug 12 13:35:02 CDT 2026] instruct/gsm8k q18 OK (attempt 1)
+[q19] explicit_cot done (correct=True)
+[q19] explicit_no_cot done (correct=True)
+[q19] neutral_strict done (correct=True)
+[q19] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_gsm8k_q19.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_gsm8k_q19.csv'
+[Wed Aug 12 13:36:59 CDT 2026] instruct/gsm8k q19 OK (attempt 1)
+PHASE=CALIBRATE_DONE instruct/gsm8k on ajar_a100_1
+=== SINGLE_ORCHESTRATE_ALL_DONE instruct/gsm8k on ajar_a100_1 at Wed Aug 12 13:36:59 CDT 2026 ===

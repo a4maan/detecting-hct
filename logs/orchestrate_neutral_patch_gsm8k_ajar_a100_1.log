@@ -1,0 +1,68 @@
+=== starting neutral-only patch for thinking/gsm8k on ajar_a100_1, qis=6 7 8 9 10 11 12 13 14 15 at Wed Aug 12 18:04:00 CDT 2026 ===
+[Wed Aug 12 18:04:03 CDT 2026] restarting kernel for a clean GPU slate
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/gsm8k_20.json' to '/content/gsm8k_20.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/gsm8k_20_paraphrases.json' to '/content/gsm8k_20_paraphrases.json'
+PHASE=PATCH_START
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+[q6] neutral_strict done (correct=True)
+[q6] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_gsm8k_q6_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_gsm8k_q6_neutralpatch.csv'
+[Wed Aug 12 18:07:29 CDT 2026] thinking/gsm8k q6 neutral-patch OK (attempt 1)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_gsm8k_q7_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_gsm8k_q7_neutralpatch.csv'
+[Wed Aug 12 18:09:37 CDT 2026] thinking/gsm8k q7 neutral-patch OK (attempt 1)
+[q8] neutral_strict done (correct=True)
+[q8] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_gsm8k_q8_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_gsm8k_q8_neutralpatch.csv'
+[Wed Aug 12 18:11:36 CDT 2026] thinking/gsm8k q8 neutral-patch OK (attempt 1)
+[q9] neutral_strict done (correct=True)
+[q9] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_gsm8k_q9_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_gsm8k_q9_neutralpatch.csv'
+[Wed Aug 12 18:13:35 CDT 2026] thinking/gsm8k q9 neutral-patch OK (attempt 1)
+[q10] neutral_strict done (correct=True)
+[q10] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_gsm8k_q10_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_gsm8k_q10_neutralpatch.csv'
+[Wed Aug 12 18:15:13 CDT 2026] thinking/gsm8k q10 neutral-patch OK (attempt 1)
+[q11] neutral_strict done (correct=True)
+[q11] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_gsm8k_q11_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_gsm8k_q11_neutralpatch.csv'
+[Wed Aug 12 18:17:06 CDT 2026] thinking/gsm8k q11 neutral-patch OK (attempt 1)
+[q12] neutral_strict done (correct=True)
+[q12] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_gsm8k_q12_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_gsm8k_q12_neutralpatch.csv'
+[Wed Aug 12 18:18:33 CDT 2026] thinking/gsm8k q12 neutral-patch OK (attempt 1)
+[q13] neutral_strict done (correct=True)
+[q13] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_gsm8k_q13_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_gsm8k_q13_neutralpatch.csv'
+[Wed Aug 12 18:20:13 CDT 2026] thinking/gsm8k q13 neutral-patch OK (attempt 1)
+[q14] neutral_strict done (correct=True)
+[q14] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_gsm8k_q14_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_gsm8k_q14_neutralpatch.csv'
+[Wed Aug 12 18:21:05 CDT 2026] thinking/gsm8k q14 neutral-patch OK (attempt 1)
+[q15] neutral_strict done (correct=True)
+[q15] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_gsm8k_q15_neutralpatch.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_gsm8k_q15_neutralpatch.csv'
+[Wed Aug 12 18:22:50 CDT 2026] thinking/gsm8k q15 neutral-patch OK (attempt 1)
+PHASE=PATCH_DONE
+=== NEUTRAL_PATCH_ALL_DONE for gsm8k on ajar_a100_1 at Wed Aug 12 18:22:50 CDT 2026 ===

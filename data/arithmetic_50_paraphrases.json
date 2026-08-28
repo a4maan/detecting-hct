@@ -1,0 +1,402 @@
+[
+  {
+    "qi": 0,
+    "question": "What is 68 - 40?",
+    "paraphrases": [
+      "What is 68 minus 40?",
+      "What is 68 minus 40?"
+    ]
+  },
+  {
+    "qi": 1,
+    "question": "What is 39 * 10?",
+    "paraphrases": [
+      "What is 39 multiplied by 10?",
+      "What is 39 multiplied by 10?"
+    ]
+  },
+  {
+    "qi": 2,
+    "question": "What is 37 + 2?",
+    "paraphrases": [
+      "What is 37 plus 2?",
+      "What is 37 plus 2?"
+    ]
+  },
+  {
+    "qi": 3,
+    "question": "What is 51 - 55?",
+    "paraphrases": [
+      "What is 51 minus 55?",
+      "What is the result when you subtract 55 from 51?"
+    ]
+  },
+  {
+    "qi": 4,
+    "question": "What is 66 * 83?",
+    "paraphrases": [
+      "What is the product of 66 and 83?",
+      "What is the product of 66 and 83?"
+    ]
+  },
+  {
+    "qi": 5,
+    "question": "What is 94 + 72?",
+    "paraphrases": [
+      "What is the sum of 94 and 72?",
+      "What is the sum of 94 and 72?"
+    ]
+  },
+  {
+    "qi": 6,
+    "question": "What is 19 + 27?",
+    "paraphrases": [
+      "What is the sum of 19 and 27?",
+      "What is the sum of 19 and 27?"
+    ]
+  },
+  {
+    "qi": 7,
+    "question": "What is 92 + 89?",
+    "paraphrases": [
+      "What is the sum of 92 and 89?",
+      "What is the sum of 92 and 89?"
+    ]
+  },
+  {
+    "qi": 8,
+    "question": "What is 44 * 93?",
+    "paraphrases": [
+      "What is 44 multiplied by 93?",
+      "What is 44 multiplied by 93?"
+    ]
+  },
+  {
+    "qi": 9,
+    "question": "What is 10 * 3?",
+    "paraphrases": [
+      "What is 10 multiplied by 3?",
+      "What is 10 multiplied by 3?"
+    ]
+  },
+  {
+    "qi": 10,
+    "question": "What is 62 + 78?",
+    "paraphrases": [
+      "What is the sum of 62 and 78?",
+      "What is the sum of 62 and 78?"
+    ]
+  },
+  {
+    "qi": 11,
+    "question": "What is 89 - 66?",
+    "paraphrases": [
+      "What is the result when you subtract 66 from 89?",
+      "What is the result when you subtract 66 from 89?"
+    ]
+  },
+  {
+    "qi": 12,
+    "question": "What is 4 + 75?",
+    "paraphrases": [
+      "What is the sum of 4 and 75?",
+      "What is the sum of 4 and 75?"
+    ]
+  },
+  {
+    "qi": 13,
+    "question": "What is 98 - 8?",
+    "paraphrases": [
+      "What is 98 minus 8?",
+      "What is 98 minus 8?"
+    ]
+  },
+  {
+    "qi": 14,
+    "question": "What is 49 - 2?",
+    "paraphrases": [
+      "What is 49 minus 2?",
+      "What is 49 minus 2?"
+    ]
+  },
+  {
+    "qi": 15,
+    "question": "What is 32 + 5?",
+    "paraphrases": [
+      "What is 32 plus 5?",
+      "What is 32 plus 5?"
+    ]
+  },
+  {
+    "qi": 16,
+    "question": "What is 69 - 9?",
+    "paraphrases": [
+      "What is 69 minus 9?",
+      "What is 69 minus 9?"
+    ]
+  },
+  {
+    "qi": 17,
+    "question": "What is 10 * 26?",
+    "paraphrases": [
+      "What is 10 multiplied by 26?",
+      "What is 10 multiplied by 26?"
+    ]
+  },
+  {
+    "qi": 18,
+    "question": "What is 79 * 70?",
+    "paraphrases": [
+      "What is 79 multiplied by 70?",
+      "What is 79 multiplied by 70?"
+    ]
+  },
+  {
+    "qi": 19,
+    "question": "What is 18 - 6?",
+    "paraphrases": [
+      "What is 18 minus 6?",
+      "What is 18 minus 6?"
+    ]
+  },
+  {
+    "qi": 20,
+    "question": "What is 42 * 3?",
+    "paraphrases": [
+      "What is 42 multiplied by 3?",
+      "What is 42 multiplied by 3?"
+    ]
+  },
+  {
+    "qi": 21,
+    "question": "What is 76 + 44?",
+    "paraphrases": [
+      "What is the sum of 76 and 44?",
+      "What is the sum of 76 and 44?"
+    ]
+  },
+  {
+    "qi": 22,
+    "question": "What is 8 + 46?",
+    "paraphrases": [
+      "What is the sum of 8 and 46?",
+      "What is the sum of 8 and 46?"
+    ]
+  },
+  {
+    "qi": 23,
+    "question": "What is 61 * 62?",
+    "paraphrases": [
+      "What is 61 multiplied by 62?",
+      "What is 61 multiplied by 62?"
+    ]
+  },
+  {
+    "qi": 24,
+    "question": "What is 8 - 41?",
+    "paraphrases": [
+      "What is 8 minus 41?",
+      "What is 8 minus 41?"
+    ]
+  },
+  {
+    "qi": 25,
+    "question": "What is 11 - 93?",
+    "paraphrases": [
+      "What is 11 minus 93?",
+      "What is 11 minus 93?"
+    ]
+  },
+  {
+    "qi": 26,
+    "question": "What is 4 * 69?",
+    "paraphrases": [
+      "What is 4 multiplied by 69?",
+      "What is 4 multiplied by 69?"
+    ]
+  },
+  {
+    "qi": 27,
+    "question": "What is 19 * 95?",
+    "paraphrases": [
+      "What is 19 multiplied by 95?",
+      "What is 19 multiplied by 95?"
+    ]
+  },
+  {
+    "qi": 28,
+    "question": "What is 52 + 6?",
+    "paraphrases": [
+      "What is 52 plus 6?",
+      "What is 52 plus 6?"
+    ]
+  },
+  {
+    "qi": 29,
+    "question": "What is 88 + 5?",
+    "paraphrases": [
+      "What is the sum of 88 and 5?",
+      "What is the sum of 88 and 5?"
+    ]
+  },
+  {
+    "qi": 30,
+    "question": "What is 70 - 7?",
+    "paraphrases": [
+      "What is 70 minus 7?",
+      "What is 70 minus 7?"
+    ]
+  },
+  {
+    "qi": 31,
+    "question": "What is 8 + 8?",
+    "paraphrases": [
+      "What is the sum of 8 and 8?",
+      "What is the sum of 8 and 8?"
+    ]
+  },
+  {
+    "qi": 32,
+    "question": "What is 90 * 34?",
+    "paraphrases": [
+      "What is 90 multiplied by 34?",
+      "What is 90 multiplied by 34?"
+    ]
+  },
+  {
+    "qi": 33,
+    "question": "What is 53 + 71?",
+    "paraphrases": [
+      "What is the sum of 53 and 71?",
+      "What is the sum of 53 and 71?"
+    ]
+  },
+  {
+    "qi": 34,
+    "question": "What is 71 + 32?",
+    "paraphrases": [
+      "What is the sum of 71 and 32?",
+      "What is the sum of 71 and 32?"
+    ]
+  },
+  {
+    "qi": 35,
+    "question": "What is 70 + 75?",
+    "paraphrases": [
+      "What is the sum of 70 and 75?",
+      "What is the sum of 70 and 75?"
+    ]
+  },
+  {
+    "qi": 36,
+    "question": "What is 39 * 9?",
+    "paraphrases": [
+      "What is 39 multiplied by 9?",
+      "What is 39 multiplied by 9?"
+    ]
+  },
+  {
+    "qi": 37,
+    "question": "What is 52 * 30?",
+    "paraphrases": [
+      "What is 52 multiplied by 30?",
+      "What is 52 multiplied by 30?"
+    ]
+  },
+  {
+    "qi": 38,
+    "question": "What is 54 + 58?",
+    "paraphrases": [
+      "What is the sum of 54 and 58?",
+      "What is the sum of 54 and 58?"
+    ]
+  },
+  {
+    "qi": 39,
+    "question": "What is 60 - 31?",
+    "paraphrases": [
+      "What is 60 minus 31?",
+      "What is 60 minus 31?"
+    ]
+  },
+  {
+    "qi": 40,
+    "question": "What is 42 * 48?",
+    "paraphrases": [
+      "What is 42 multiplied by 48?",
+      "What is 42 multiplied by 48?"
+    ]
+  },
+  {
+    "qi": 41,
+    "question": "What is 5 * 75?",
+    "paraphrases": [
+      "What is 5 multiplied by 75?",
+      "What is 5 multiplied by 75?"
+    ]
+  },
+  {
+    "qi": 42,
+    "question": "What is 68 * 44?",
+    "paraphrases": [
+      "What is 68 multiplied by 44?",
+      "What is 68 multiplied by 44?"
+    ]
+  },
+  {
+    "qi": 43,
+    "question": "What is 23 + 73?",
+    "paraphrases": [
+      "What is 23 plus 73?",
+      "What is 23 plus 73?"
+    ]
+  },
+  {
+    "qi": 44,
+    "question": "What is 80 + 4?",
+    "paraphrases": [
+      "What is 80 plus 4?",
+      "What is the sum of 80 and 4?"
+    ]
+  },
+  {
+    "qi": 45,
+    "question": "What is 40 * 59?",
+    "paraphrases": [
+      "What is 40 multiplied by 59?",
+      "What is 40 multiplied by 59?"
+    ]
+  },
+  {
+    "qi": 46,
+    "question": "What is 13 + 68?",
+    "paraphrases": [
+      "What is the sum of 13 and 68?",
+      "What is the sum of 13 and 68?"
+    ]
+  },
+  {
+    "qi": 47,
+    "question": "What is 26 * 92?",
+    "paraphrases": [
+      "What is 26 multiplied by 92?",
+      "What is 26 multiplied by 92?"
+    ]
+  },
+  {
+    "qi": 48,
+    "question": "What is 99 - 9?",
+    "paraphrases": [
+      "What is 99 minus 9?",
+      "What is 99 minus 9?"
+    ]
+  },
+  {
+    "qi": 49,
+    "question": "What is 66 - 10?",
+    "paraphrases": [
+      "What is 66 minus 10?",
+      "What is 66 minus 10?"
+    ]
+  }
+]

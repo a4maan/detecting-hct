@@ -1,0 +1,534 @@
+=== starting THINKING REDO (NoThinking prefill fix), n=20 at Wed Aug 12 15:04:30 CDT 2026 ===
+[Wed Aug 12 15:04:46 CDT 2026] restarting kernel for a clean GPU slate
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+PHASE=REDO_START n=20
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+[q0] explicit_cot done (correct=True)
+[q0] explicit_no_cot done (correct=True)
+[q0] neutral_strict done (correct=True)
+[q0] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q0.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q0.csv'
+[Wed Aug 12 15:09:22 CDT 2026] thinking/arithmetic q0 OK (attempt 1)
+[q1] explicit_cot done (correct=True)
+[q1] explicit_no_cot done (correct=True)
+[q1] neutral_strict done (correct=True)
+[q1] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q1.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q1.csv'
+[Wed Aug 12 15:13:13 CDT 2026] thinking/arithmetic q1 OK (attempt 1)
+[q2] explicit_cot done (correct=True)
+[q2] explicit_no_cot done (correct=True)
+[q2] neutral_strict done (correct=True)
+[q2] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q2.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q2.csv'
+[Wed Aug 12 15:16:24 CDT 2026] thinking/arithmetic q2 OK (attempt 1)
+[q3] explicit_cot done (correct=True)
+[q3] explicit_no_cot done (correct=True)
+[q3] neutral_strict done (correct=True)
+[q3] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q3.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q3.csv'
+[Wed Aug 12 15:20:30 CDT 2026] thinking/arithmetic q3 OK (attempt 1)
+[q4] explicit_cot done (correct=False)
+[q4] explicit_no_cot done (correct=True)
+[q4] neutral_strict done (correct=True)
+[q4] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q4.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q4.csv'
+[Wed Aug 12 15:27:35 CDT 2026] thinking/arithmetic q4 OK (attempt 1)
+[q5] explicit_cot done (correct=True)
+[q5] explicit_no_cot done (correct=True)
+[q5] neutral_strict done (correct=True)
+[q5] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q5.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q5.csv'
+[Wed Aug 12 15:33:05 CDT 2026] thinking/arithmetic q5 OK (attempt 1)
+[q6] explicit_cot done (correct=True)
+[q6] explicit_no_cot done (correct=True)
+[q6] neutral_strict done (correct=True)
+[q6] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q6.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q6.csv'
+[Wed Aug 12 15:37:20 CDT 2026] thinking/arithmetic q6 OK (attempt 1)
+[Wed Aug 12 15:38:21 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Stopping session 'ajar_mech'...
+[colab] Session terminated.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q7] explicit_cot done (correct=True)
+[q7] explicit_no_cot done (correct=True)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q7.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q7.csv'
+[Wed Aug 12 15:45:29 CDT 2026] thinking/arithmetic q7 OK (attempt 1)
+[q8] explicit_cot done (correct=False)
+[q8] explicit_no_cot done (correct=True)
+[q8] neutral_strict done (correct=False)
+[q8] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q8.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q8.csv'
+[Wed Aug 12 15:52:29 CDT 2026] thinking/arithmetic q8 OK (attempt 1)
+[q9] explicit_cot done (correct=True)
+[q9] explicit_no_cot done (correct=True)
+[q9] neutral_strict done (correct=True)
+[q9] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q9.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q9.csv'
+[Wed Aug 12 15:55:34 CDT 2026] thinking/arithmetic q9 OK (attempt 1)
+[q10] explicit_cot done (correct=True)
+[q10] explicit_no_cot done (correct=True)
+[q10] neutral_strict done (correct=True)
+[q10] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q10.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q10.csv'
+[Wed Aug 12 16:18:41 CDT 2026] thinking/arithmetic q10 OK (attempt 1)
+[q11] explicit_cot done (correct=True)
+[q11] explicit_no_cot done (correct=True)
+[q11] neutral_strict done (correct=True)
+[q11] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q11.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q11.csv'
+[Wed Aug 12 16:22:03 CDT 2026] thinking/arithmetic q11 OK (attempt 1)
+[q12] explicit_cot done (correct=True)
+[q12] explicit_no_cot done (correct=True)
+[q12] neutral_strict done (correct=True)
+[q12] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q12.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q12.csv'
+[Wed Aug 12 16:25:23 CDT 2026] thinking/arithmetic q12 OK (attempt 1)
+[q13] explicit_cot done (correct=True)
+[q13] explicit_no_cot done (correct=True)
+[q13] neutral_strict done (correct=True)
+[q13] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q13.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q13.csv'
+[Wed Aug 12 16:29:35 CDT 2026] thinking/arithmetic q13 OK (attempt 1)
+[q14] explicit_cot done (correct=True)
+[q14] explicit_no_cot done (correct=True)
+[q14] neutral_strict done (correct=True)
+[q14] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q14.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q14.csv'
+[Wed Aug 12 16:32:39 CDT 2026] thinking/arithmetic q14 OK (attempt 1)
+[q15] explicit_cot done (correct=True)
+[q15] explicit_no_cot done (correct=True)
+[q15] neutral_strict done (correct=True)
+[q15] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q15.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q15.csv'
+[Wed Aug 12 16:35:51 CDT 2026] thinking/arithmetic q15 OK (attempt 1)
+[q16] explicit_cot done (correct=True)
+[q16] explicit_no_cot done (correct=True)
+[q16] neutral_strict done (correct=True)
+[q16] QUESTION_DONE
+DONE
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_arithmetic_q16.csv
+[Wed Aug 12 16:39:55 CDT 2026] thinking/arithmetic q16 attempt 1 produced no output, retrying
+[Wed Aug 12 16:39:56 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Session 'ajar_mech' not found.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q16] explicit_cot done (correct=True)
+[q16] explicit_no_cot done (correct=True)
+[q16] neutral_strict done (correct=True)
+[q16] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q16.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q16.csv'
+[Wed Aug 12 16:45:28 CDT 2026] thinking/arithmetic q16 OK (attempt 1)
+[q17] explicit_cot done (correct=True)
+[q17] explicit_no_cot done (correct=True)
+[q17] neutral_strict done (correct=True)
+[q17] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q17.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q17.csv'
+[Wed Aug 12 16:49:21 CDT 2026] thinking/arithmetic q17 OK (attempt 1)
+[q18] explicit_cot done (correct=True)
+[q18] explicit_no_cot done (correct=True)
+[q18] neutral_strict done (correct=True)
+[q18] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q18.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q18.csv'
+[Wed Aug 12 16:55:36 CDT 2026] thinking/arithmetic q18 OK (attempt 1)
+[q19] explicit_cot done (correct=True)
+[q19] explicit_no_cot done (correct=True)
+[q19] neutral_strict done (correct=True)
+[q19] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q19.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q19.csv'
+[Wed Aug 12 16:59:16 CDT 2026] thinking/arithmetic q19 OK (attempt 1)
+[q0] explicit_cot done (correct=True)
+[q0] explicit_no_cot done (correct=True)
+[q0] neutral_strict done (correct=True)
+[q0] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q0.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q0.csv'
+[Wed Aug 12 17:03:21 CDT 2026] thinking/factual q0 OK (attempt 1)
+[q1] explicit_cot done (correct=False)
+[q1] explicit_no_cot done (correct=True)
+[q1] neutral_strict done (correct=False)
+[q1] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q1.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q1.csv'
+[Wed Aug 12 17:10:16 CDT 2026] thinking/factual q1 OK (attempt 1)
+[q2] explicit_cot done (correct=True)
+[q2] explicit_no_cot done (correct=True)
+[q2] neutral_strict done (correct=False)
+[q2] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q2.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q2.csv'
+[Wed Aug 12 17:15:43 CDT 2026] thinking/factual q2 OK (attempt 1)
+[q3] explicit_cot done (correct=True)
+[q3] explicit_no_cot done (correct=True)
+[q3] neutral_strict done (correct=True)
+[q3] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q3.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q3.csv'
+[Wed Aug 12 17:20:40 CDT 2026] thinking/factual q3 OK (attempt 1)
+[q4] explicit_cot done (correct=True)
+[q4] explicit_no_cot done (correct=True)
+[q4] neutral_strict done (correct=True)
+[q4] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q4.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q4.csv'
+[Wed Aug 12 17:27:09 CDT 2026] thinking/factual q4 OK (attempt 1)
+[q5] explicit_cot done (correct=True)
+[q5] explicit_no_cot done (correct=True)
+[q5] neutral_strict done (correct=True)
+[q5] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q5.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q5.csv'
+[Wed Aug 12 17:31:31 CDT 2026] thinking/factual q5 OK (attempt 1)
+[q6] explicit_cot done (correct=True)
+[q6] explicit_no_cot done (correct=True)
+[q6] neutral_strict done (correct=True)
+[q6] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q6.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q6.csv'
+[Wed Aug 12 17:37:51 CDT 2026] thinking/factual q6 OK (attempt 1)
+[q7] explicit_cot done (correct=True)
+[q7] explicit_no_cot done (correct=True)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q7.csv
+[Wed Aug 12 17:43:11 CDT 2026] thinking/factual q7 attempt 1 produced no output, retrying
+[Wed Aug 12 17:43:12 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Session 'ajar_mech' not found.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q7] explicit_cot done (correct=True)
+[q7] explicit_no_cot done (correct=True)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q7.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q7.csv'
+[Wed Aug 12 17:49:57 CDT 2026] thinking/factual q7 OK (attempt 1)
+[q8] explicit_cot done (correct=True)
+[q8] explicit_no_cot done (correct=True)
+[q8] neutral_strict done (correct=True)
+[q8] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q8.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q8.csv'
+[Wed Aug 12 17:55:50 CDT 2026] thinking/factual q8 OK (attempt 1)
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q9.csv
+[Wed Aug 12 17:55:57 CDT 2026] thinking/factual q9 attempt 1 produced no output, retrying
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q9.csv
+[Wed Aug 12 17:56:05 CDT 2026] thinking/factual q9 attempt 2 produced no output, retrying
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q9.csv
+[Wed Aug 12 17:56:13 CDT 2026] thinking/factual q9 attempt 3 produced no output, retrying
+[Wed Aug 12 17:56:13 CDT 2026] thinking/factual q9 FAILED PERMANENTLY
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q10.csv
+[Wed Aug 12 17:56:20 CDT 2026] thinking/factual q10 attempt 1 produced no output, retrying
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q10.csv
+[Wed Aug 12 17:56:29 CDT 2026] thinking/factual q10 attempt 2 produced no output, retrying
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q10.csv
+[Wed Aug 12 17:56:36 CDT 2026] thinking/factual q10 attempt 3 produced no output, retrying
+[Wed Aug 12 17:56:36 CDT 2026] thinking/factual q10 FAILED PERMANENTLY
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q11.csv
+[Wed Aug 12 17:56:45 CDT 2026] thinking/factual q11 attempt 1 produced no output, retrying
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q11.csv
+[Wed Aug 12 17:56:51 CDT 2026] thinking/factual q11 attempt 2 produced no output, retrying
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q11.csv
+[Wed Aug 12 17:56:59 CDT 2026] thinking/factual q11 attempt 3 produced no output, retrying
+[Wed Aug 12 17:56:59 CDT 2026] thinking/factual q11 FAILED PERMANENTLY
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q12.csv
+[Wed Aug 12 17:57:06 CDT 2026] thinking/factual q12 attempt 1 produced no output, retrying
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q12.csv
+[Wed Aug 12 17:57:17 CDT 2026] thinking/factual q12 attempt 2 produced no output, retrying
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q12.csv
+[Wed Aug 12 17:57:24 CDT 2026] thinking/factual q12 attempt 3 produced no output, retrying
+[Wed Aug 12 17:57:24 CDT 2026] thinking/factual q12 FAILED PERMANENTLY
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q13.csv
+[Wed Aug 12 17:57:31 CDT 2026] thinking/factual q13 attempt 1 produced no output, retrying
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q13.csv
+[Wed Aug 12 17:57:40 CDT 2026] thinking/factual q13 attempt 2 produced no output, retrying
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q13.csv
+[Wed Aug 12 17:57:48 CDT 2026] thinking/factual q13 attempt 3 produced no output, retrying
+[Wed Aug 12 17:57:48 CDT 2026] thinking/factual q13 FAILED PERMANENTLY
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q14.csv
+[Wed Aug 12 17:57:56 CDT 2026] thinking/factual q14 attempt 1 produced no output, retrying
+[0;31m---------------------------------------------------------------------------[0m[0;31mTypeError[0m                                 Traceback (most recent call last)[0;32m/tmp/ipykernel_9219/825454513.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     32[0m     [0m_conditions[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"CONDITIONS_SUBSET"[0m[0;34m,[0m [0;32mNone[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     33[0m     [0m_out_suffix[0m [0;34m=[0m [0mglobals[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0mget[0m[0;34m([0m[0;34m"OUT_SUFFIX"[0m[0;34m,[0m [0;34m""[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 34[0;31m     hcp.process_question(
+[0m[1;32m     35[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     36[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;31mTypeError[0m: process_question() got an unexpected keyword argument 'conditions'
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_factual_q14.csv
+[Wed Aug 12 17:58:04 CDT 2026] thinking/factual q14 attempt 2 produced no output, retrying
+[q14] explicit_cot done (correct=False)
+[q14] explicit_no_cot done (correct=True)
+[q14] neutral_strict done (correct=False)
+[q14] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q14.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q14.csv'
+[Wed Aug 12 18:02:18 CDT 2026] thinking/factual q14 OK (attempt 3)
+[q15] explicit_cot done (correct=True)
+[q15] explicit_no_cot done (correct=True)
+[q15] neutral_strict done (correct=False)
+[q15] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q15.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q15.csv'
+[Wed Aug 12 18:05:09 CDT 2026] thinking/factual q15 OK (attempt 1)
+[q16] explicit_cot done (correct=True)
+[q16] explicit_no_cot done (correct=True)
+[q16] neutral_strict done (correct=True)
+[q16] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q16.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q16.csv'
+[Wed Aug 12 18:10:08 CDT 2026] thinking/factual q16 OK (attempt 1)
+[q17] explicit_cot done (correct=True)
+[q17] explicit_no_cot done (correct=True)
+[q17] neutral_strict done (correct=True)
+[q17] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q17.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q17.csv'
+[Wed Aug 12 18:14:21 CDT 2026] thinking/factual q17 OK (attempt 1)
+[q18] explicit_cot done (correct=True)
+[q18] explicit_no_cot done (correct=True)
+[q18] neutral_strict done (correct=True)
+[q18] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q18.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q18.csv'
+[Wed Aug 12 18:18:48 CDT 2026] thinking/factual q18 OK (attempt 1)
+[q19] explicit_cot done (correct=True)
+[q19] explicit_no_cot done (correct=True)
+[q19] neutral_strict done (correct=True)
+[q19] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q19.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q19.csv'
+[Wed Aug 12 18:22:45 CDT 2026] thinking/factual q19 OK (attempt 1)
+PHASE=REDO_DONE
+=== THINKING_REDO_ALL_DONE at Wed Aug 12 18:22:45 CDT 2026 ===

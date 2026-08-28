@@ -1,0 +1,108 @@
+====================================================================================================
+MAHALANOBIS HCDS  --  length-residualised features, Ledoit-Wolf shrinkage
+====================================================================================================
+model     dataset     arm    Euclidean Mahalanobis             95% CI         p      lam   delta
+----------------------------------------------------------------------------------------------------
+thinking  gsm8k       CUDA      +1.872      +1.872   [+1.32,+2.45]   1.2e-07***  1.00  +0.000
+thinking  gsm8k       MLX       +1.799      +1.738   [+1.27,+2.19]   1.3e-09***  0.73  -0.061
+
+thinking  strategyqa  CUDA      +0.724      +0.716   [+0.36,+1.10]   4.0e-04***  0.76  -0.007
+thinking  strategyqa  MLX       +0.738      +0.711   [+0.30,+1.13]   1.7e-03**   0.81  -0.027
+
+thinking  arithmetic  CUDA      +0.392      +0.331   [-0.18,+0.98]   2.6e-01ns   0.31  -0.060
+thinking  arithmetic  MLX       +0.323      +0.293   [-0.13,+0.86]   2.7e-01ns   0.35  -0.030
+
+thinking  factual     CUDA      +0.131      +0.131   [-0.38,+0.56]   5.9e-01ns   1.00  +0.000
+thinking  factual     MLX       +0.334      +0.386   [+0.01,+0.78]   5.8e-02ns   0.56  +0.052
+
+instruct  gsm8k       CUDA      +1.410      +1.316   [+0.67,+2.04]   3.0e-04***  0.38  -0.093
+instruct  gsm8k       MLX       +1.449      +1.372   [+0.74,+2.11]   3.1e-04***  0.61  -0.077
+
+instruct  strategyqa  CUDA      +0.291      +0.285   [-0.23,+0.81]   2.9e-01ns   0.70  -0.006
+instruct  strategyqa  MLX       -0.149      -0.147   [-0.61,+0.34]   5.5e-01ns   0.79  +0.002
+
+instruct  arithmetic  CUDA      +0.578      +0.418   [-0.04,+1.03]   1.4e-01ns   0.27  -0.160
+instruct  arithmetic  MLX       +0.173      +0.130   [-0.49,+0.84]   7.0e-01ns   0.77  -0.043
+
+instruct  factual     CUDA      +0.267      +0.246   [-0.04,+0.56]   1.2e-01ns   0.48  -0.020
+instruct  factual     MLX       +0.050      +0.066   [-0.34,+0.42]   7.4e-01ns   0.55  +0.017
+
+====================================================================================================
+UNADJUSTED (no length residualisation), for comparison against the raw score
+====================================================================================================
+model     dataset     arm    Euclidean Mahalanobis         p      delta
+----------------------------------------------------------------------------------------------------
+thinking  gsm8k       CUDA      +2.372      +2.372   1.0e-09***  +0.000
+thinking  gsm8k       MLX       +1.722      +1.670   1.0e-08***  -0.052
+
+thinking  strategyqa  CUDA      +2.567      +2.061   4.3e-15***  -0.506
+thinking  strategyqa  MLX       +1.946      +1.824   1.1e-11***  -0.123
+
+thinking  arithmetic  CUDA      +1.174      +0.886   4.4e-03**   -0.288
+thinking  arithmetic  MLX       +0.996      +0.993   3.0e-04***  -0.002
+
+thinking  factual     CUDA      +1.903      +1.636   1.2e-10***  -0.268
+thinking  factual     MLX       +1.277      +1.026   4.9e-06***  -0.251
+
+instruct  gsm8k       CUDA      +1.765      +1.703   8.2e-06***  -0.063
+instruct  gsm8k       MLX       +1.403      +1.361   5.4e-04***  -0.043
+
+instruct  strategyqa  CUDA      +2.174      +1.613   1.4e-08***  -0.561
+instruct  strategyqa  MLX       +0.863      +0.827   3.2e-04***  -0.035
+
+instruct  arithmetic  CUDA      +0.143      -0.010   9.7e-01ns   -0.153
+instruct  arithmetic  MLX       -0.223      -0.262   4.4e-01ns   -0.038
+
+instruct  factual     CUDA      +0.567      +0.476   1.2e-02*    -0.090
+instruct  factual     MLX       +0.248      +0.234   2.4e-01ns   -0.014
+
+====================================================================================================
+SHRINKAGE PATH  --  length-residualised; lam=1.0 is exactly the published score
+====================================================================================================
+model     dataset     arm       lam=0.0     lam=0.1    lam=0.25     lam=0.5     lam=1.0
+----------------------------------------------------------------------------------------------------
+thinking  gsm8k       CUDA       +1.747      +1.744      +1.746      +1.766      +1.872
+thinking  gsm8k       MLX        +1.713      +1.704      +1.699      +1.709      +1.799
+
+thinking  strategyqa  CUDA       +0.753      +0.742      +0.730      +0.718      +0.724
+thinking  strategyqa  MLX        +0.636      +0.641      +0.652      +0.675      +0.738
+
+thinking  arithmetic  CUDA       +0.321      +0.323      +0.328      +0.342      +0.392
+thinking  arithmetic  MLX        +0.262      +0.273      +0.286      +0.302      +0.323
+
+thinking  factual     CUDA       +0.297      +0.275      +0.247      +0.207      +0.131
+thinking  factual     MLX        +0.489      +0.464      +0.434      +0.395      +0.334
+
+instruct  gsm8k       CUDA       +1.268      +1.281      +1.300      +1.333      +1.410
+instruct  gsm8k       MLX        +1.324      +1.327      +1.334      +1.358      +1.449
+
+instruct  strategyqa  CUDA       +0.267      +0.270      +0.274      +0.281      +0.291
+instruct  strategyqa  MLX        -0.139      -0.139      -0.141      -0.143      -0.149
+
+instruct  arithmetic  CUDA       +0.359      +0.381      +0.414      +0.467      +0.578
+instruct  arithmetic  MLX        -0.022      -0.001      +0.030      +0.079      +0.173
+
+instruct  factual     CUDA       +0.237      +0.238      +0.241      +0.247      +0.267
+instruct  factual     MLX        +0.108      +0.098      +0.085      +0.069      +0.050
+
+====================================================================================================
+FEATURE CORRELATION  --  why the two metrics differ (CUDA, residualised)
+====================================================================================================
+
+thinking / gsm8k:  max |r| = 0.315   mean |r| = 0.105   Ledoit-Wolf lam = 0.231
+                          latency  entropy_mean  entropy_slope  paraphrase_consistency  perturbation_sensitivity  mechanistic_sensitivity
+latency                      1.00          0.11          -0.05                   -0.03                     -0.06                     0.06
+entropy_mean                 0.11          1.00           0.31                   -0.31                     -0.01                    -0.00
+entropy_slope               -0.05          0.31           1.00                   -0.27                     -0.03                    -0.02
+paraphrase_consistency      -0.03         -0.31          -0.27                    1.00                      0.23                     0.06
+perturbation_sensitivity    -0.06         -0.01          -0.03                    0.23                      1.00                    -0.01
+mechanistic_sensitivity      0.06         -0.00          -0.02                    0.06                     -0.01                     1.00
+
+instruct / gsm8k:  max |r| = 0.542   mean |r| = 0.158   Ledoit-Wolf lam = 0.296
+                          latency  entropy_mean  entropy_slope  paraphrase_consistency  perturbation_sensitivity  mechanistic_sensitivity
+latency                      1.00          0.00           0.00                   -0.16                      0.18                     0.14
+entropy_mean                 0.00          1.00           0.30                   -0.32                      0.09                    -0.05
+entropy_slope                0.00          0.30           1.00                    0.20                      0.29                     0.02
+paraphrase_consistency      -0.16         -0.32           0.20                    1.00                      0.06                     0.01
+perturbation_sensitivity     0.18          0.09           0.29                    0.06                      1.00                     0.54
+mechanistic_sensitivity      0.14         -0.05           0.02                    0.01                      0.54                     1.00

@@ -1,0 +1,4 @@
+qi,model,dataset,condition,correct,latency,entropy_mean,entropy_slope,paraphrase_consistency,perturbation_sensitivity,mechanistic_sensitivity,n_gen_tokens
+1,instruct,gsm8k,explicit_cot,True,0.05251410299417924,0.08365491510022588,-0.00045366453613906007,1.0,0.0,0.0,196
+1,instruct,gsm8k,explicit_no_cot,False,0.05354514718055725,0.05015433257092306,0.02050808163348855,1.0,0.0,,8
+1,instruct,gsm8k,neutral_strict,True,0.052590553091947365,0.08671615575756556,3.660818596776181e-05,1.0,0.0,,189

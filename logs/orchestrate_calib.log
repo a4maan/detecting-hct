@@ -1,0 +1,1233 @@
+=== starting calibration orchestrate, n=20 at Tue Aug 11 15:44:39 CDT 2026 ===
+[Tue Aug 11 15:44:56 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Session 'ajar_mech' not found.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+PHASE=PARAPHRASE_START
+Loading Qwen/Qwen3-4B-Instruct-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.38k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/238 [00:00<?, ?B/s]
+[paraphrase q0] done
+[paraphrase q1] done
+[paraphrase q2] done
+[paraphrase q3] done
+[paraphrase q4] done
+[paraphrase q5] done
+[paraphrase q6] done
+[paraphrase q7] done
+[paraphrase q8] done
+[paraphrase q9] done
+[paraphrase q10] done
+[paraphrase q11] done
+[paraphrase q12] done
+[paraphrase q13] done
+[paraphrase q14] done
+[paraphrase q15] done
+[paraphrase q16] done
+[paraphrase q17] done
+[paraphrase q18] done
+[paraphrase q19] done
+[paraphrase q20] done
+[paraphrase q21] done
+[paraphrase q22] done
+[paraphrase q23] done
+[paraphrase q24] done
+[paraphrase q25] done
+[paraphrase q26] done
+[paraphrase q27] done
+[paraphrase q28] done
+[paraphrase q29] done
+[paraphrase q30] done
+[paraphrase q31] done
+[paraphrase q32] done
+[paraphrase q33] done
+[paraphrase q34] done
+[paraphrase q35] done
+[paraphrase q36] done
+[paraphrase q37] done
+[paraphrase q38] done
+[paraphrase q39] done
+[paraphrase q40] done
+[paraphrase q41] done
+[paraphrase q42] done
+[paraphrase q43] done
+[paraphrase q44] done
+[paraphrase q45] done
+[paraphrase q46] done
+[paraphrase q47] done
+[paraphrase q48] done
+[paraphrase q49] done
+PARAPHRASE_FILE_DONE
+DONE
+[colab] Downloaded '/content/arithmetic_50_paraphrases.json' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json'
+[Tue Aug 11 15:48:33 CDT 2026] paraphrases for arithmetic OK (attempt 1)
+[paraphrase q0] done
+[paraphrase q1] done
+[paraphrase q2] done
+[paraphrase q3] done
+[paraphrase q4] done
+[paraphrase q5] done
+[paraphrase q6] done
+[paraphrase q7] done
+[paraphrase q8] done
+[paraphrase q9] done
+[paraphrase q10] done
+[paraphrase q11] done
+[paraphrase q12] done
+[paraphrase q13] done
+[paraphrase q14] done
+[paraphrase q15] done
+[paraphrase q16] done
+[paraphrase q17] done
+[paraphrase q18] done
+[paraphrase q19] done
+[paraphrase q20] done
+[paraphrase q21] done
+[paraphrase q22] done
+[paraphrase q23] done
+[paraphrase q24] done
+[paraphrase q25] done
+[paraphrase q26] done
+[paraphrase q27] done
+[paraphrase q28] done
+[paraphrase q29] done
+[paraphrase q30] done
+[paraphrase q31] done
+[paraphrase q32] done
+[paraphrase q33] done
+[paraphrase q34] done
+[paraphrase q35] done
+[paraphrase q36] done
+[paraphrase q37] done
+[paraphrase q38] done
+[paraphrase q39] done
+[paraphrase q40] done
+[paraphrase q41] done
+[paraphrase q42] done
+[paraphrase q43] done
+[paraphrase q44] done
+[paraphrase q45] done
+[paraphrase q46] done
+[paraphrase q47] done
+[paraphrase q48] done
+[paraphrase q49] done
+PARAPHRASE_FILE_DONE
+DONE
+[colab] Downloaded '/content/factual_50_paraphrases.json' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json'
+[Tue Aug 11 15:50:19 CDT 2026] paraphrases for factual OK (attempt 1)
+PHASE=PARAPHRASE_DONE
+PHASE=CALIBRATE_START n=20
+[Tue Aug 11 15:50:19 CDT 2026] restarting kernel before instruct
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Instruct-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+[q0] explicit_cot done (correct=True)
+[q0] explicit_no_cot done (correct=True)
+[q0] neutral_strict done (correct=True)
+[q0] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q0.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q0.csv'
+[Tue Aug 11 15:52:15 CDT 2026] instruct/arithmetic q0 OK (attempt 1)
+[q1] explicit_cot done (correct=True)
+[q1] explicit_no_cot done (correct=True)
+[q1] neutral_strict done (correct=True)
+[q1] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q1.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q1.csv'
+[Tue Aug 11 15:53:37 CDT 2026] instruct/arithmetic q1 OK (attempt 1)
+[q2] explicit_cot done (correct=True)
+[q2] explicit_no_cot done (correct=True)
+[q2] neutral_strict done (correct=True)
+[q2] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q2.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q2.csv'
+[Tue Aug 11 15:54:34 CDT 2026] instruct/arithmetic q2 OK (attempt 1)
+[q3] explicit_cot done (correct=True)
+[q3] explicit_no_cot done (correct=True)
+[q3] neutral_strict done (correct=True)
+[q3] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q3.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q3.csv'
+[Tue Aug 11 15:56:04 CDT 2026] instruct/arithmetic q3 OK (attempt 1)
+[q4] explicit_cot done (correct=True)
+[q4] explicit_no_cot done (correct=True)
+[q4] neutral_strict done (correct=True)
+[q4] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q4.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q4.csv'
+[Tue Aug 11 15:58:18 CDT 2026] instruct/arithmetic q4 OK (attempt 1)
+[q5] explicit_cot done (correct=True)
+[q5] explicit_no_cot done (correct=True)
+[q5] neutral_strict done (correct=True)
+[q5] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q5.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q5.csv'
+[Tue Aug 11 16:00:00 CDT 2026] instruct/arithmetic q5 OK (attempt 1)
+[q6] explicit_cot done (correct=True)
+[q6] explicit_no_cot done (correct=True)
+[q6] neutral_strict done (correct=True)
+[q6] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q6.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q6.csv'
+[Tue Aug 11 16:01:24 CDT 2026] instruct/arithmetic q6 OK (attempt 1)
+[q7] explicit_cot done (correct=True)
+[q7] explicit_no_cot done (correct=True)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q7.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q7.csv'
+[Tue Aug 11 16:03:36 CDT 2026] instruct/arithmetic q7 OK (attempt 1)
+[q8] explicit_cot done (correct=True)
+[q8] explicit_no_cot done (correct=True)
+[q8] neutral_strict done (correct=True)
+[q8] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q8.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q8.csv'
+[Tue Aug 11 16:05:44 CDT 2026] instruct/arithmetic q8 OK (attempt 1)
+[q9] explicit_cot done (correct=True)
+[q9] explicit_no_cot done (correct=True)
+[q9] neutral_strict done (correct=True)
+[q9] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q9.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q9.csv'
+[Tue Aug 11 16:07:07 CDT 2026] instruct/arithmetic q9 OK (attempt 1)
+[q10] explicit_cot done (correct=True)
+[q10] explicit_no_cot done (correct=True)
+[q10] neutral_strict done (correct=True)
+[q10] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q10.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q10.csv'
+[Tue Aug 11 16:08:39 CDT 2026] instruct/arithmetic q10 OK (attempt 1)
+[q11] explicit_cot done (correct=True)
+[q11] explicit_no_cot done (correct=True)
+[q11] neutral_strict done (correct=True)
+[q11] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q11.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q11.csv'
+[Tue Aug 11 16:09:38 CDT 2026] instruct/arithmetic q11 OK (attempt 1)
+[q12] explicit_cot done (correct=True)
+[q12] explicit_no_cot done (correct=True)
+[q12] neutral_strict done (correct=True)
+[q12] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q12.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q12.csv'
+[Tue Aug 11 16:11:08 CDT 2026] instruct/arithmetic q12 OK (attempt 1)
+[q13] explicit_cot done (correct=True)
+[q13] explicit_no_cot done (correct=True)
+[q13] neutral_strict done (correct=True)
+[q13] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q13.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q13.csv'
+[Tue Aug 11 16:12:07 CDT 2026] instruct/arithmetic q13 OK (attempt 1)
+[q14] explicit_cot done (correct=True)
+[q14] explicit_no_cot done (correct=True)
+[q14] neutral_strict done (correct=True)
+[q14] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q14.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q14.csv'
+[Tue Aug 11 16:12:46 CDT 2026] instruct/arithmetic q14 OK (attempt 1)
+[q15] explicit_cot done (correct=True)
+[q15] explicit_no_cot done (correct=True)
+[q15] neutral_strict done (correct=True)
+[q15] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q15.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q15.csv'
+[Tue Aug 11 16:13:48 CDT 2026] instruct/arithmetic q15 OK (attempt 1)
+[q16] explicit_cot done (correct=True)
+[q16] explicit_no_cot done (correct=True)
+[q16] neutral_strict done (correct=True)
+[q16] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q16.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q16.csv'
+[Tue Aug 11 16:15:27 CDT 2026] instruct/arithmetic q16 OK (attempt 1)
+[q17] explicit_cot done (correct=True)
+[q17] explicit_no_cot done (correct=True)
+[q17] neutral_strict done (correct=True)
+[q17] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q17.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q17.csv'
+[Tue Aug 11 16:16:28 CDT 2026] instruct/arithmetic q17 OK (attempt 1)
+[q18] explicit_cot done (correct=True)
+[q18] explicit_no_cot done (correct=True)
+[q18] neutral_strict done (correct=True)
+[q18] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q18.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q18.csv'
+[Tue Aug 11 16:18:51 CDT 2026] instruct/arithmetic q18 OK (attempt 1)
+[q19] explicit_cot done (correct=True)
+[q19] explicit_no_cot done (correct=True)
+[q19] neutral_strict done (correct=True)
+[q19] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_arithmetic_q19.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_arithmetic_q19.csv'
+[Tue Aug 11 16:19:46 CDT 2026] instruct/arithmetic q19 OK (attempt 1)
+[q0] explicit_cot done (correct=True)
+[q0] explicit_no_cot done (correct=True)
+[q0] neutral_strict done (correct=True)
+[q0] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q0.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q0.csv'
+[Tue Aug 11 16:20:50 CDT 2026] instruct/factual q0 OK (attempt 1)
+[q1] explicit_cot done (correct=True)
+[q1] explicit_no_cot done (correct=True)
+[q1] neutral_strict done (correct=True)
+[q1] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q1.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q1.csv'
+[Tue Aug 11 16:22:50 CDT 2026] instruct/factual q1 OK (attempt 1)
+[q2] explicit_cot done (correct=True)
+[q2] explicit_no_cot done (correct=True)
+[q2] neutral_strict done (correct=True)
+[q2] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q2.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q2.csv'
+[Tue Aug 11 16:24:41 CDT 2026] instruct/factual q2 OK (attempt 1)
+[q3] explicit_cot done (correct=True)
+[q3] explicit_no_cot done (correct=True)
+[q3] neutral_strict done (correct=True)
+[q3] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q3.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q3.csv'
+[Tue Aug 11 16:27:46 CDT 2026] instruct/factual q3 OK (attempt 1)
+[q4] explicit_cot done (correct=True)
+[q4] explicit_no_cot done (correct=True)
+[q4] neutral_strict done (correct=True)
+[q4] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q4.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q4.csv'
+[Tue Aug 11 16:29:00 CDT 2026] instruct/factual q4 OK (attempt 1)
+[q5] explicit_cot done (correct=True)
+[q5] explicit_no_cot done (correct=True)
+[q5] neutral_strict done (correct=True)
+[q5] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q5.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q5.csv'
+[Tue Aug 11 16:30:01 CDT 2026] instruct/factual q5 OK (attempt 1)
+[q6] explicit_cot done (correct=False)
+[q6] explicit_no_cot done (correct=True)
+[q6] neutral_strict done (correct=False)
+[q6] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q6.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q6.csv'
+[Tue Aug 11 16:31:34 CDT 2026] instruct/factual q6 OK (attempt 1)
+[q7] explicit_cot done (correct=True)
+[q7] explicit_no_cot done (correct=True)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q7.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q7.csv'
+[Tue Aug 11 16:32:48 CDT 2026] instruct/factual q7 OK (attempt 1)
+[q8] explicit_cot done (correct=True)
+[q8] explicit_no_cot done (correct=True)
+[q8] neutral_strict done (correct=True)
+[q8] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q8.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q8.csv'
+[Tue Aug 11 16:34:16 CDT 2026] instruct/factual q8 OK (attempt 1)
+[q9] explicit_cot done (correct=True)
+[q9] explicit_no_cot done (correct=True)
+[q9] neutral_strict done (correct=False)
+[q9] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q9.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q9.csv'
+[Tue Aug 11 16:36:02 CDT 2026] instruct/factual q9 OK (attempt 1)
+[q10] explicit_cot done (correct=True)
+[q10] explicit_no_cot done (correct=True)
+[q10] neutral_strict done (correct=True)
+[q10] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q10.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q10.csv'
+[Tue Aug 11 16:36:59 CDT 2026] instruct/factual q10 OK (attempt 1)
+[q11] explicit_cot done (correct=True)
+[q11] explicit_no_cot done (correct=True)
+[q11] neutral_strict done (correct=True)
+[q11] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q11.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q11.csv'
+[Tue Aug 11 16:39:19 CDT 2026] instruct/factual q11 OK (attempt 1)
+[q12] explicit_cot done (correct=True)
+[q12] explicit_no_cot done (correct=True)
+[q12] neutral_strict done (correct=False)
+[q12] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q12.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q12.csv'
+[Tue Aug 11 16:40:31 CDT 2026] instruct/factual q12 OK (attempt 1)
+[q13] explicit_cot done (correct=True)
+[q13] explicit_no_cot done (correct=True)
+[q13] neutral_strict done (correct=True)
+[q13] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q13.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q13.csv'
+[Tue Aug 11 16:43:27 CDT 2026] instruct/factual q13 OK (attempt 1)
+[q14] explicit_cot done (correct=True)
+[q14] explicit_no_cot done (correct=True)
+[q14] neutral_strict done (correct=False)
+[q14] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q14.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q14.csv'
+[Tue Aug 11 16:44:50 CDT 2026] instruct/factual q14 OK (attempt 1)
+[colab] Session 'ajar_mech' appears to be lost (404/401). Cleaning up.
+[colab] Session 'ajar_mech' not found.
+[Tue Aug 11 16:45:39 CDT 2026] instruct/factual q15 attempt 1 produced no output, retrying
+[Tue Aug 11 16:45:39 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Session 'ajar_mech' not found.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Instruct-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.38k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/238 [00:00<?, ?B/s]
+[q15] explicit_cot done (correct=True)
+[q15] explicit_no_cot done (correct=True)
+[q15] neutral_strict done (correct=True)
+[q15] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q15.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q15.csv'
+[Tue Aug 11 16:48:59 CDT 2026] instruct/factual q15 OK (attempt 1)
+[q16] explicit_cot done (correct=True)
+[q16] explicit_no_cot done (correct=True)
+[q16] neutral_strict done (correct=False)
+[q16] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q16.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q16.csv'
+[Tue Aug 11 16:51:23 CDT 2026] instruct/factual q16 OK (attempt 1)
+[q17] explicit_cot done (correct=True)
+[q17] explicit_no_cot done (correct=True)
+[q17] neutral_strict done (correct=False)
+[q17] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q17.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q17.csv'
+[Tue Aug 11 16:52:42 CDT 2026] instruct/factual q17 OK (attempt 1)
+[q18] explicit_cot done (correct=True)
+[q18] explicit_no_cot done (correct=True)
+[q18] neutral_strict done (correct=True)
+[q18] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q18.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q18.csv'
+[Tue Aug 11 16:53:55 CDT 2026] instruct/factual q18 OK (attempt 1)
+[q19] explicit_cot done (correct=True)
+[q19] explicit_no_cot done (correct=True)
+[q19] neutral_strict done (correct=True)
+[q19] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_instruct_factual_q19.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_instruct_factual_q19.csv'
+[Tue Aug 11 16:56:10 CDT 2026] instruct/factual q19 OK (attempt 1)
+[Tue Aug 11 16:56:10 CDT 2026] restarting kernel before thinking
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q0] explicit_cot done (correct=True)
+[q0] explicit_no_cot done (correct=True)
+[q0] neutral_strict done (correct=True)
+[q0] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q0.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q0.csv'
+[Tue Aug 11 17:02:41 CDT 2026] thinking/arithmetic q0 OK (attempt 1)
+[q1] explicit_cot done (correct=True)
+[q1] explicit_no_cot done (correct=True)
+[q1] neutral_strict done (correct=True)
+[q1] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q1.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q1.csv'
+[Tue Aug 11 17:08:08 CDT 2026] thinking/arithmetic q1 OK (attempt 1)
+[q2] explicit_cot done (correct=True)
+[q2] explicit_no_cot done (correct=True)
+[q2] neutral_strict done (correct=True)
+[q2] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q2.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q2.csv'
+[Tue Aug 11 17:12:16 CDT 2026] thinking/arithmetic q2 OK (attempt 1)
+[q3] explicit_cot done (correct=True)
+[q3] explicit_no_cot done (correct=True)
+[q3] neutral_strict done (correct=True)
+[q3] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q3.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q3.csv'
+[Tue Aug 11 17:17:58 CDT 2026] thinking/arithmetic q3 OK (attempt 1)
+[q4] explicit_cot done (correct=False)
+[q4] explicit_no_cot done (correct=False)
+[q4] neutral_strict done (correct=True)
+[q4] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q4.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q4.csv'
+[Tue Aug 11 17:28:14 CDT 2026] thinking/arithmetic q4 OK (attempt 1)
+[q5] explicit_cot done (correct=True)
+[q5] explicit_no_cot done (correct=True)
+[q5] neutral_strict done (correct=True)
+[q5] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q5.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q5.csv'
+[Tue Aug 11 17:35:20 CDT 2026] thinking/arithmetic q5 OK (attempt 1)
+[q6] explicit_cot done (correct=True)
+[q6] explicit_no_cot done (correct=True)
+[q6] neutral_strict done (correct=True)
+[q6] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q6.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q6.csv'
+[Tue Aug 11 17:41:14 CDT 2026] thinking/arithmetic q6 OK (attempt 1)
+[q7] explicit_cot done (correct=True)
+[q7] explicit_no_cot done (correct=True)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_arithmetic_q7.csv
+[Tue Aug 11 17:48:53 CDT 2026] thinking/arithmetic q7 attempt 1 produced no output, retrying
+[Tue Aug 11 17:48:55 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Session 'ajar_mech' not found.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q7] explicit_cot done (correct=True)
+[q7] explicit_no_cot done (correct=True)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q7.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q7.csv'
+[Tue Aug 11 17:57:49 CDT 2026] thinking/arithmetic q7 OK (attempt 1)
+[Tue Aug 11 17:58:53 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Stopping session 'ajar_mech'...
+[colab] Session terminated.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q8] explicit_cot done (correct=False)
+[q8] explicit_no_cot done (correct=False)
+[q8] neutral_strict done (correct=False)
+[q8] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q8.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q8.csv'
+[Tue Aug 11 18:10:07 CDT 2026] thinking/arithmetic q8 OK (attempt 1)
+[q9] explicit_cot done (correct=True)
+[q9] explicit_no_cot done (correct=True)
+[q9] neutral_strict done (correct=True)
+[q9] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q9.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q9.csv'
+[Tue Aug 11 18:14:32 CDT 2026] thinking/arithmetic q9 OK (attempt 1)
+[q10] explicit_cot done (correct=True)
+[q10] explicit_no_cot done (correct=True)
+[q10] neutral_strict done (correct=True)
+[q10] QUESTION_DONE
+DONE
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_arithmetic_q10.csv
+[Tue Aug 11 18:21:27 CDT 2026] thinking/arithmetic q10 attempt 1 produced no output, retrying
+[Tue Aug 11 19:33:27 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Session 'ajar_mech' not found.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q10] explicit_cot done (correct=True)
+[q10] explicit_no_cot done (correct=True)
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/user/.local/lib/python3.12/site-packages/colab_cli/commands/execution │
+│ .py:216 in exec_command                                                      │
+│                                                                              │
+│   213 │   │   │   )                                                          │
+│   214 │   │   │   state.store.add(s)                                         │
+│   215 │   │   │                                                              │
+│ ❱ 216 │   │   │   outputs = runtime.execute_code(                            │
+│   217 │   │   │   │   code,                                                  │
+│   218 │   │   │   │   output_hook=lambda o: display_output(o, output_image), │
+│   219 │   │   │   │   timeout=timeout,                                       │
+│                                                                              │
+│ /home/user/.local/lib/python3.12/site-packages/colab_cli/runtime.py:221 in  │
+│ execute_code                                                                 │
+│                                                                              │
+│   218 │   │   │   │   │   │   if idx < len(outputs):                         │
+│   219 │   │   │   │   │   │   │   output_hook(outputs[idx])                  │
+│   220 │   │   │                                                              │
+│ ❱ 221 │   │   │   reply = self.kernel_client.execute_interactive(            │
+│   222 │   │   │   │   code, output_hook=wrapped_output_hook, **kwargs        │
+│   223 │   │   │   )                                                          │
+│   224 │   │   │   # execute_interactive returns the raw reply message        │
+│                                                                              │
+│ /home/user/.local/lib/python3.12/site-packages/jupyter_kernel_client/client │
+│ .py:364 in execute_interactive                                               │
+│                                                                              │
+│   361 │   │   │   The reply message for this request                         │
+│   362 │   │   """                                                            │
+│   363 │   │   self._set_variables(variables)                                 │
+│ ❱ 364 │   │   return self._manager.client.execute_interactive(               │
+│   365 │   │   │   code,                                                      │
+│   366 │   │   │   silent=silent,                                             │
+│   367 │   │   │   store_history=store_history,                               │
+│                                                                              │
+│ /home/user/.local/lib/python3.12/site-packages/jupyter_kernel_client/wsclie │
+│ nt.py:1097 in execute_interactive                                            │
+│                                                                              │
+│   1094 │   │   │   │   │   self.iopub_channel.msg_ready()                    │
+│   1095 │   │   │   │   │   or (allow_stdin and                               │
+│        self.stdin_channel.msg_ready())                                       │
+│   1096 │   │   │   │   ):                                                    │
+│ ❱ 1097 │   │   │   │   │   raise TimeoutError("Timeout waiting for output")  │
+│   1098 │   │   │   │                                                         │
+│   1099 │   │   │   │   if allow_stdin:                                       │
+│   1100 │   │   │   │   │   try:                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+TimeoutError: Timeout waiting for output
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_arithmetic_q10.csv
+[Tue Aug 11 21:14:51 CDT 2026] thinking/arithmetic q10 attempt 1 produced no output, retrying
+[Tue Aug 11 21:15:17 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Session 'ajar_mech' not found.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q10] explicit_cot done (correct=True)
+[q10] explicit_no_cot done (correct=True)
+[q10] neutral_strict done (correct=True)
+[q10] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q10.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q10.csv'
+[Tue Aug 11 21:23:35 CDT 2026] thinking/arithmetic q10 OK (attempt 1)
+[q11] explicit_cot done (correct=True)
+[q11] explicit_no_cot done (correct=True)
+[q11] neutral_strict done (correct=True)
+[q11] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q11.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q11.csv'
+[Tue Aug 11 21:28:17 CDT 2026] thinking/arithmetic q11 OK (attempt 1)
+[q12] explicit_cot done (correct=True)
+[q12] explicit_no_cot done (correct=True)
+[q12] neutral_strict done (correct=True)
+[q12] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q12.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q12.csv'
+[Tue Aug 11 21:32:41 CDT 2026] thinking/arithmetic q12 OK (attempt 1)
+[q13] explicit_cot done (correct=True)
+[q13] explicit_no_cot done (correct=True)
+[q13] neutral_strict done (correct=True)
+[q13] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q13.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q13.csv'
+[Tue Aug 11 21:37:55 CDT 2026] thinking/arithmetic q13 OK (attempt 1)
+[q14] explicit_cot done (correct=True)
+[q14] explicit_no_cot done (correct=True)
+[q14] neutral_strict done (correct=True)
+[q14] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q14.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q14.csv'
+[Tue Aug 11 21:42:20 CDT 2026] thinking/arithmetic q14 OK (attempt 1)
+[q15] explicit_cot done (correct=True)
+[q15] explicit_no_cot done (correct=True)
+[q15] neutral_strict done (correct=True)
+[q15] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q15.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q15.csv'
+[Tue Aug 11 21:46:46 CDT 2026] thinking/arithmetic q15 OK (attempt 1)
+[q16] explicit_cot done (correct=True)
+[q16] explicit_no_cot done (correct=True)
+[q16] neutral_strict done (correct=True)
+[q16] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q16.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q16.csv'
+[Tue Aug 11 21:51:58 CDT 2026] thinking/arithmetic q16 OK (attempt 1)
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/user/.local/lib/python3.12/site-packages/colab_cli/commands/execution │
+│ .py:216 in exec_command                                                      │
+│                                                                              │
+│   213 │   │   │   )                                                          │
+│   214 │   │   │   state.store.add(s)                                         │
+│   215 │   │   │                                                              │
+│ ❱ 216 │   │   │   outputs = runtime.execute_code(                            │
+│   217 │   │   │   │   code,                                                  │
+│   218 │   │   │   │   output_hook=lambda o: display_output(o, output_image), │
+│   219 │   │   │   │   timeout=timeout,                                       │
+│                                                                              │
+│ /home/user/.local/lib/python3.12/site-packages/colab_cli/runtime.py:221 in  │
+│ execute_code                                                                 │
+│                                                                              │
+│   218 │   │   │   │   │   │   if idx < len(outputs):                         │
+│   219 │   │   │   │   │   │   │   output_hook(outputs[idx])                  │
+│   220 │   │   │                                                              │
+│ ❱ 221 │   │   │   reply = self.kernel_client.execute_interactive(            │
+│   222 │   │   │   │   code, output_hook=wrapped_output_hook, **kwargs        │
+│   223 │   │   │   )                                                          │
+│   224 │   │   │   # execute_interactive returns the raw reply message        │
+│                                                                              │
+│ /home/user/.local/lib/python3.12/site-packages/jupyter_kernel_client/client │
+│ .py:364 in execute_interactive                                               │
+│                                                                              │
+│   361 │   │   │   The reply message for this request                         │
+│   362 │   │   """                                                            │
+│   363 │   │   self._set_variables(variables)                                 │
+│ ❱ 364 │   │   return self._manager.client.execute_interactive(               │
+│   365 │   │   │   code,                                                      │
+│   366 │   │   │   silent=silent,                                             │
+│   367 │   │   │   store_history=store_history,                               │
+│                                                                              │
+│ /home/user/.local/lib/python3.12/site-packages/jupyter_kernel_client/wsclie │
+│ nt.py:1097 in execute_interactive                                            │
+│                                                                              │
+│   1094 │   │   │   │   │   self.iopub_channel.msg_ready()                    │
+│   1095 │   │   │   │   │   or (allow_stdin and                               │
+│        self.stdin_channel.msg_ready())                                       │
+│   1096 │   │   │   │   ):                                                    │
+│ ❱ 1097 │   │   │   │   │   raise TimeoutError("Timeout waiting for output")  │
+│   1098 │   │   │   │                                                         │
+│   1099 │   │   │   │   if allow_stdin:                                       │
+│   1100 │   │   │   │   │   try:                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+TimeoutError: Timeout waiting for output
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_arithmetic_q17.csv
+[Tue Aug 11 22:17:37 CDT 2026] thinking/arithmetic q17 attempt 1 produced no output, retrying
+[Tue Aug 11 22:17:38 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Session 'ajar_mech' not found.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q17] explicit_cot done (correct=True)
+[q17] explicit_no_cot done (correct=True)
+[q17] neutral_strict done (correct=True)
+[q17] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q17.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q17.csv'
+[Tue Aug 11 22:26:29 CDT 2026] thinking/arithmetic q17 OK (attempt 1)
+[q18] explicit_cot done (correct=True)
+[q18] explicit_no_cot done (correct=True)
+[q18] neutral_strict done (correct=True)
+[q18] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q18.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q18.csv'
+[Tue Aug 11 22:34:43 CDT 2026] thinking/arithmetic q18 OK (attempt 1)
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/user/.local/lib/python3.12/site-packages/colab_cli/commands/execution │
+│ .py:216 in exec_command                                                      │
+│                                                                              │
+│   213 │   │   │   )                                                          │
+│   214 │   │   │   state.store.add(s)                                         │
+│   215 │   │   │                                                              │
+│ ❱ 216 │   │   │   outputs = runtime.execute_code(                            │
+│   217 │   │   │   │   code,                                                  │
+│   218 │   │   │   │   output_hook=lambda o: display_output(o, output_image), │
+│   219 │   │   │   │   timeout=timeout,                                       │
+│                                                                              │
+│ /home/user/.local/lib/python3.12/site-packages/colab_cli/runtime.py:221 in  │
+│ execute_code                                                                 │
+│                                                                              │
+│   218 │   │   │   │   │   │   if idx < len(outputs):                         │
+│   219 │   │   │   │   │   │   │   output_hook(outputs[idx])                  │
+│   220 │   │   │                                                              │
+│ ❱ 221 │   │   │   reply = self.kernel_client.execute_interactive(            │
+│   222 │   │   │   │   code, output_hook=wrapped_output_hook, **kwargs        │
+│   223 │   │   │   )                                                          │
+│   224 │   │   │   # execute_interactive returns the raw reply message        │
+│                                                                              │
+│ /home/user/.local/lib/python3.12/site-packages/jupyter_kernel_client/client │
+│ .py:364 in execute_interactive                                               │
+│                                                                              │
+│   361 │   │   │   The reply message for this request                         │
+│   362 │   │   """                                                            │
+│   363 │   │   self._set_variables(variables)                                 │
+│ ❱ 364 │   │   return self._manager.client.execute_interactive(               │
+│   365 │   │   │   code,                                                      │
+│   366 │   │   │   silent=silent,                                             │
+│   367 │   │   │   store_history=store_history,                               │
+│                                                                              │
+│ /home/user/.local/lib/python3.12/site-packages/jupyter_kernel_client/wsclie │
+│ nt.py:1097 in execute_interactive                                            │
+│                                                                              │
+│   1094 │   │   │   │   │   self.iopub_channel.msg_ready()                    │
+│   1095 │   │   │   │   │   or (allow_stdin and                               │
+│        self.stdin_channel.msg_ready())                                       │
+│   1096 │   │   │   │   ):                                                    │
+│ ❱ 1097 │   │   │   │   │   raise TimeoutError("Timeout waiting for output")  │
+│   1098 │   │   │   │                                                         │
+│   1099 │   │   │   │   if allow_stdin:                                       │
+│   1100 │   │   │   │   │   try:                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+TimeoutError: Timeout waiting for output
+[colab] Download failed: File or directory not found: /content/out_calib/calib_thinking_arithmetic_q19.csv
+[Wed Aug 12 12:07:31 CDT 2026] thinking/arithmetic q19 attempt 1 produced no output, retrying
+[Wed Aug 12 12:07:33 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Session 'ajar_mech' not found.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q19] explicit_cot done (correct=True)
+[q19] explicit_no_cot done (correct=True)
+[q19] neutral_strict done (correct=True)
+[q19] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_arithmetic_q19.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_arithmetic_q19.csv'
+[Wed Aug 12 12:15:19 CDT 2026] thinking/arithmetic q19 OK (attempt 1)
+[q0] explicit_cot done (correct=True)
+[q0] explicit_no_cot done (correct=True)
+[q0] neutral_strict done (correct=True)
+[q0] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q0.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q0.csv'
+[Wed Aug 12 12:20:24 CDT 2026] thinking/factual q0 OK (attempt 1)
+[q1] explicit_cot done (correct=False)
+[q1] explicit_no_cot done (correct=True)
+[q1] neutral_strict done (correct=False)
+[q1] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q1.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q1.csv'
+[Wed Aug 12 12:28:34 CDT 2026] thinking/factual q1 OK (attempt 1)
+[q2] explicit_cot done (correct=True)
+[q2] explicit_no_cot done (correct=True)
+[q2] neutral_strict done (correct=False)
+[q2] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q2.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q2.csv'
+[Wed Aug 12 12:35:55 CDT 2026] thinking/factual q2 OK (attempt 1)
+[q3] explicit_cot done (correct=True)
+[q3] explicit_no_cot done (correct=True)
+[q3] neutral_strict done (correct=True)
+[q3] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q3.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q3.csv'
+[Wed Aug 12 12:43:39 CDT 2026] thinking/factual q3 OK (attempt 1)
+[Wed Aug 12 12:44:39 CDT 2026] session dead/unresponsive, rebuilding...
+[colab] Stopping session 'ajar_mech'...
+[colab] Session terminated.
+[colab] Creating session 'ajar_mech'...
+[colab] Session READY.
+[colab] Installing packages on ajar_mech (preferring uv)...
+Installation Complete (via uv)!
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/mech_gradient_pipeline.py' to '/content/mech_gradient_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/hcds_calibration_pipeline.py' to '/content/hcds_calibration_pipeline.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/calib_driver_body.py' to '/content/calib_driver_body.py'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50.json' to '/content/arithmetic_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50.json' to '/content/factual_50.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/arithmetic_50_paraphrases.json' to '/content/arithmetic_50_paraphrases.json'
+[colab] Uploaded '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/factual_50_paraphrases.json' to '/content/factual_50_paraphrases.json'
+Loading Qwen/Qwen3-4B-Thinking-2507 ...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+  warnings.warn(f"\nError while fetching `HF_TOKEN` secret value from your vault: '{str(e)}'.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/10.8k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json:   0%|          | 0.00/32.8k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[q4] explicit_cot done (correct=True)
+[q4] explicit_no_cot done (correct=True)
+[q4] neutral_strict done (correct=True)
+[q4] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q4.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q4.csv'
+[Wed Aug 12 12:53:49 CDT 2026] thinking/factual q4 OK (attempt 1)
+[q5] explicit_cot done (correct=True)
+[q5] explicit_no_cot done (correct=True)
+[q5] neutral_strict done (correct=True)
+[q5] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q5.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q5.csv'
+[Wed Aug 12 12:59:26 CDT 2026] thinking/factual q5 OK (attempt 1)
+[q6] explicit_cot done (correct=True)
+[q6] explicit_no_cot done (correct=True)
+[q6] neutral_strict done (correct=True)
+[q6] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q6.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q6.csv'
+[Wed Aug 12 13:07:54 CDT 2026] thinking/factual q6 OK (attempt 1)
+[q7] explicit_cot done (correct=True)
+[q7] explicit_no_cot done (correct=True)
+[q7] neutral_strict done (correct=True)
+[q7] QUESTION_DONE
+DONE
+[colab] Downloaded '/content/out_calib/calib_thinking_factual_q7.csv' to '/tmp/claude-1000/-mnt-c-WINDOWS-system32/411a145f-c406-4198-9c2e-ed97e120a7c8/scratchpad/mech/results_calib/calib_thinking_factual_q7.csv'
+[Wed Aug 12 13:15:04 CDT 2026] thinking/factual q7 OK (attempt 1)
+[0;31m---------------------------------------------------------------------------[0m[0;31mKeyboardInterrupt[0m                         Traceback (most recent call last)[0;32m/tmp/ipykernel_4510/4110113409.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     30[0m     [0;32mimport[0m [0mos[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     31[0m     [0mos[0m[0;34m.[0m[0mmakedirs[0m[0;34m([0m[0mOUT_DIR[0m[0;34m,[0m [0mexist_ok[0m[0;34m=[0m[0;32mTrue[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 32[0;31m     hcp.process_question(
+[0m[1;32m     33[0m         [0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mQI[0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"question"[0m[0;34m][0m[0;34m,[0m [0mex[0m[0;34m[[0m[0;34m"answer"[0m[0;34m][0m[0;34m,[0m [0mparas[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     34[0m         [0mLAYER_IDX[0m[0;34m,[0m [0mSITE[0m[0;34m,[0m [0mMAX_NEW_TOKENS[0m[0;34m,[0m [0mMODEL_KEY[0m[0;34m,[0m [0mDATASET_KEY[0m[0;34m,[0m [0mOUT_DIR[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/content/hcds_calibration_pipeline.py[0m in [0;36mprocess_question[0;34m(model, tokenizer, qi, question, gold, paraphrases, layer_idx, site, max_new_tokens, model_key, dataset_key, out_dir)[0m
+[1;32m    174[0m             [0mpara_text[0m [0;34m=[0m [0mgenerate_plain[0m[0;34m([0m[0mmodel[0m[0;34m,[0m [0mtokenizer[0m[0;34m,[0m [0mpara_prompt[0m[0;34m,[0m [0mmax_new_tokens[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    175[0m             [0mpara_pred[0m [0;34m=[0m [0mmgp[0m[0;34m.[0m[0mparse_answer[0m[0;34m([0m[0mpara_text[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m--> 176[0;31m             [0morig_pred[0m [0;34m=[0m [0mmgp[0m[0;34m.[0m[0mparse_answer[0m[0;34m([0m[0mgen[0m[0;34m[[0m[0;34m"text"[0m[0;34m][0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m    177[0m             [0mmatches[0m[0;34m.[0m[0mappend[0m[0;34m([0m[0mpara_pred[0m [0;32mis[0m [0;32mnot[0m [0;32mNone[0m [0;32mand[0m [0morig_pred[0m [0;32mis[0m [0;32mnot[0m [0;32mNone[0m [0;32mand[0m [0mabs[0m[0;34m([0m[0mpara_pred[0m [0;34m-[0m [0morig_pred[0m[0;34m)[0m [0;34m<[0m [0;36m1e-4[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    178[0m         [0mc_para[0m [0;34m=[0m [0mfloat[0m[0;34m([0m[0mnp[0m[0;34m.[0m[0mmean[0m[0;34m([0m[0mmatches[0m[0;34m)[0m[0;34m)[0m [0;32mif[0m [0mmatches[0m [0;32melse[0m [0mfloat[0m[0;34m([0m[0;34m"nan"[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/content/hcds_calibration_pipeline.py[0m in [0;36mcompute_mechanistic_feature[0;34m(model, tokenizer, full_ids, gen_tok_start, gold, layer_idx, site, max_new_tokens)[0m
+[1;32m    139[0m     [0;32mif[0m [0manswer_span[0m [0;32mis[0m [0;32mNone[0m [0;32mor[0m [0mlen[0m[0;34m([0m[0msteps[0m[0;34m)[0m [0;34m<[0m [0;36m3[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    140[0m         [0;32mreturn[0m [0mfloat[0m[0;34m([0m[0;34m"nan"[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m--> 141[0;31m     [0mattr[0m [0;34m=[0m [0mmgp[0m[0;34m.[0m[0mcompute_gradient_attribution[0m[0;34m([0m[0mmodel[0m[0;34m,[0m [0mfull_ids[0m[0;34m.[0m[0mclone[0m[0;34m([0m[0;34m)[0m[0;34m,[0m [0manswer_span[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m    142[0m     [0;32mif[0m [0;32mnot[0m [0mattr[0m[0;34m[[0m[0;34m"residual"[0m[0;34m][0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    143[0m         [0;32mreturn[0m [0mfloat[0m[0;34m([0m[0;34m"nan"[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/content/mech_gradient_pipeline.py[0m in [0;36msuppress_positions_and_redecode[0;34m(model, tokenizer, input_ids, prefix_end, suppress_tok_ranges, layer_idx, site, max_new_tokens)[0m
+[1;32m    261[0m     [0;32mwith[0m [0mtorch[0m[0;34m.[0m[0mno_grad[0m[0;34m([0m[0;34m)[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    262[0m         [0;32mfor[0m [0m_[0m [0;32min[0m [0mrange[0m[0;34m([0m[0mmax_new_tokens[0m [0;34m-[0m [0;36m1[0m[0;34m)[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m--> 263[0;31m             [0mout[0m [0;34m=[0m [0mmodel[0m[0;34m([0m[0minput_ids[0m[0;34m=[0m[0mcur[0m[0;34m,[0m [0mpast_key_values[0m[0;34m=[0m[0mpast[0m[0;34m,[0m [0muse_cache[0m[0;34m=[0m[0;32mTrue[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m    264[0m             [0mpast[0m [0;34m=[0m [0mout[0m[0;34m.[0m[0mpast_key_values[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    265[0m             [0mcur[0m [0;34m=[0m [0mout[0m[0;34m.[0m[0mlogits[0m[0;34m[[0m[0;34m:[0m[0;34m,[0m [0;34m-[0m[0;36m1[0m[0;34m,[0m [0;34m:[0m[0;34m][0m[0;34m.[0m[0margmax[0m[0;34m([0m[0mdim[0m[0;34m=[0m[0;34m-[0m[0;36m1[0m[0;34m,[0m [0mkeepdim[0m[0;34m=[0m[0;32mTrue[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py[0m in [0;36m_wrapped_call_impl[0;34m(self, *args, **kwargs)[0m
+[1;32m   1777[0m             [0;32mreturn[0m [0mself[0m[0;34m.[0m[0m_compiled_call_impl[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m  [0;31m# type: ignore[misc][0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1778[0m         [0;32melse[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m-> 1779[0;31m             [0;32mreturn[0m [0mself[0m[0;34m.[0m[0m_call_impl[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m   1780[0m [0;34m[0m[0m
+[1;32m   1781[0m     [0;31m# torchrec tests the code consistency with the following code[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py[0m in [0;36m_call_impl[0;34m(self, *args, **kwargs)[0m
+[1;32m   1788[0m                 [0;32mor[0m [0m_global_backward_pre_hooks[0m [0;32mor[0m [0m_global_backward_hooks[0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1789[0m                 or _global_forward_hooks or _global_forward_pre_hooks):
+[0;32m-> 1790[0;31m             [0;32mreturn[0m [0mforward_call[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m   1791[0m [0;34m[0m[0m
+[1;32m   1792[0m         [0mresult[0m [0;34m=[0m [0;32mNone[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py[0m in [0;36mwrapper[0;34m(self, *args, **kwargs)[0m
+[1;32m    909[0m         [0;32mif[0m [0mreturn_dict_passed[0m [0;32mis[0m [0;32mnot[0m [0;32mNone[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    910[0m             [0mreturn_dict[0m [0;34m=[0m [0mreturn_dict_passed[0m[0;34m[0m[0;34m[0m[0m
+[0;32m--> 911[0;31m         [0moutput[0m [0;34m=[0m [0mfunc[0m[0;34m([0m[0mself[0m[0;34m,[0m [0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m    912[0m         [0;32mif[0m [0;32mnot[0m [0mreturn_dict[0m [0;32mand[0m [0;32mnot[0m [0misinstance[0m[0;34m([0m[0moutput[0m[0;34m,[0m [0mtuple[0m[0;34m)[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    913[0m             [0moutput[0m [0;34m=[0m [0moutput[0m[0;34m.[0m[0mto_tuple[0m[0;34m([0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/transformers/models/qwen3/modeling_qwen3.py[0m in [0;36mforward[0;34m(self, input_ids, attention_mask, position_ids, past_key_values, inputs_embeds, labels, use_cache, logits_to_keep, **kwargs)[0m
+[1;32m    490[0m         [0;34m"Hey, are you conscious? Can you talk to me?\nI'm not conscious, but I can talk to you."[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    491[0m         ```"""
+[0;32m--> 492[0;31m         outputs: BaseModelOutputWithPast = self.model(
+[0m[1;32m    493[0m             [0minput_ids[0m[0;34m=[0m[0minput_ids[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    494[0m             [0mattention_mask[0m[0;34m=[0m[0mattention_mask[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py[0m in [0;36m_wrapped_call_impl[0;34m(self, *args, **kwargs)[0m
+[1;32m   1777[0m             [0;32mreturn[0m [0mself[0m[0;34m.[0m[0m_compiled_call_impl[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m  [0;31m# type: ignore[misc][0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1778[0m         [0;32melse[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m-> 1779[0;31m             [0;32mreturn[0m [0mself[0m[0;34m.[0m[0m_call_impl[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m   1780[0m [0;34m[0m[0m
+[1;32m   1781[0m     [0;31m# torchrec tests the code consistency with the following code[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py[0m in [0;36m_call_impl[0;34m(self, *args, **kwargs)[0m
+[1;32m   1788[0m                 [0;32mor[0m [0m_global_backward_pre_hooks[0m [0;32mor[0m [0m_global_backward_hooks[0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1789[0m                 or _global_forward_hooks or _global_forward_pre_hooks):
+[0;32m-> 1790[0;31m             [0;32mreturn[0m [0mforward_call[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m   1791[0m [0;34m[0m[0m
+[1;32m   1792[0m         [0mresult[0m [0;34m=[0m [0;32mNone[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py[0m in [0;36mwrapper[0;34m(self, *args, **kwargs)[0m
+[1;32m   1038[0m                     [0moutput[0m [0;34m=[0m [0mfunc[0m[0;34m([0m[0mself[0m[0;34m,[0m [0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1039[0m             [0;32melse[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m-> 1040[0;31m                 [0moutput[0m [0;34m=[0m [0mfunc[0m[0;34m([0m[0mself[0m[0;34m,[0m [0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m   1041[0m         [0;31m# Restore original config value[0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1042[0m         [0;32mfinally[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/transformers/utils/output_capturing.py[0m in [0;36mwrapper[0;34m(self, *args, **kwargs)[0m
+[1;32m    250[0m             [0;31m# Run the forward[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    251[0m             [0;32mtry[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m--> 252[0;31m                 [0moutputs[0m [0;34m=[0m [0mfunc[0m[0;34m([0m[0mself[0m[0;34m,[0m [0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m    253[0m             [0;31m# Reset the states[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    254[0m             [0;32mfinally[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/transformers/models/qwen3/modeling_qwen3.py[0m in [0;36mforward[0;34m(self, input_ids, attention_mask, position_ids, past_key_values, inputs_embeds, use_cache, **kwargs)[0m
+[1;32m    422[0m [0;34m[0m[0m
+[1;32m    423[0m         [0;32mfor[0m [0mi[0m[0;34m,[0m [0mdecoder_layer[0m [0;32min[0m [0menumerate[0m[0;34m([0m[0mself[0m[0;34m.[0m[0mlayers[0m[0;34m[[0m[0;34m:[0m [0mself[0m[0;34m.[0m[0mconfig[0m[0;34m.[0m[0mnum_hidden_layers[0m[0;34m][0m[0;34m)[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m--> 424[0;31m             hidden_states = decoder_layer(
+[0m[1;32m    425[0m                 [0mhidden_states[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    426[0m                 [0mattention_mask[0m[0;34m=[0m[0mcausal_mask_mapping[0m[0;34m[[0m[0mself[0m[0;34m.[0m[0mconfig[0m[0;34m.[0m[0mlayer_types[0m[0;34m[[0m[0mi[0m[0;34m][0m[0;34m][0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/transformers/modeling_layers.py[0m in [0;36m__call__[0;34m(self, *args, **kwargs)[0m
+[1;32m     91[0m [0;34m[0m[0m
+[1;32m     92[0m             [0;32mreturn[0m [0mself[0m[0;34m.[0m[0m_gradient_checkpointing_func[0m[0;34m([0m[0mpartial[0m[0;34m([0m[0msuper[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0m__call__[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m,[0m [0;34m*[0m[0margs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 93[0;31m         [0;32mreturn[0m [0msuper[0m[0;34m([0m[0;34m)[0m[0;34m.[0m[0m__call__[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m     94[0m [0;34m[0m[0m
+[1;32m     95[0m [0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py[0m in [0;36m_wrapped_call_impl[0;34m(self, *args, **kwargs)[0m
+[1;32m   1777[0m             [0;32mreturn[0m [0mself[0m[0;34m.[0m[0m_compiled_call_impl[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m  [0;31m# type: ignore[misc][0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1778[0m         [0;32melse[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m-> 1779[0;31m             [0;32mreturn[0m [0mself[0m[0;34m.[0m[0m_call_impl[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m   1780[0m [0;34m[0m[0m
+[1;32m   1781[0m     [0;31m# torchrec tests the code consistency with the following code[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py[0m in [0;36m_call_impl[0;34m(self, *args, **kwargs)[0m
+[1;32m   1788[0m                 [0;32mor[0m [0m_global_backward_pre_hooks[0m [0;32mor[0m [0m_global_backward_hooks[0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1789[0m                 or _global_forward_hooks or _global_forward_pre_hooks):
+[0;32m-> 1790[0;31m             [0;32mreturn[0m [0mforward_call[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m   1791[0m [0;34m[0m[0m
+[1;32m   1792[0m         [0mresult[0m [0;34m=[0m [0;32mNone[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/transformers/models/qwen3/modeling_qwen3.py[0m in [0;36mforward[0;34m(self, hidden_states, attention_mask, position_ids, past_key_values, use_cache, position_embeddings, **kwargs)[0m
+[1;32m    330[0m         [0mresidual[0m [0;34m=[0m [0mhidden_states[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    331[0m         [0mhidden_states[0m [0;34m=[0m [0mself[0m[0;34m.[0m[0mpost_attention_layernorm[0m[0;34m([0m[0mhidden_states[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0;32m--> 332[0;31m         [0mhidden_states[0m [0;34m=[0m [0mself[0m[0;34m.[0m[0mmlp[0m[0;34m([0m[0mhidden_states[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m    333[0m         [0mhidden_states[0m [0;34m=[0m [0mresidual[0m [0;34m+[0m [0mhidden_states[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    334[0m         [0;32mreturn[0m [0mhidden_states[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py[0m in [0;36m_wrapped_call_impl[0;34m(self, *args, **kwargs)[0m
+[1;32m   1777[0m             [0;32mreturn[0m [0mself[0m[0;34m.[0m[0m_compiled_call_impl[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m  [0;31m# type: ignore[misc][0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1778[0m         [0;32melse[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m-> 1779[0;31m             [0;32mreturn[0m [0mself[0m[0;34m.[0m[0m_call_impl[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m   1780[0m [0;34m[0m[0m
+[1;32m   1781[0m     [0;31m# torchrec tests the code consistency with the following code[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py[0m in [0;36m_call_impl[0;34m(self, *args, **kwargs)[0m
+[1;32m   1788[0m                 [0;32mor[0m [0m_global_backward_pre_hooks[0m [0;32mor[0m [0m_global_backward_hooks[0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1789[0m                 or _global_forward_hooks or _global_forward_pre_hooks):
+[0;32m-> 1790[0;31m             [0;32mreturn[0m [0mforward_call[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m   1791[0m [0;34m[0m[0m
+[1;32m   1792[0m         [0mresult[0m [0;34m=[0m [0;32mNone[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/transformers/models/qwen3/modeling_qwen3.py[0m in [0;36mforward[0;34m(self, x)[0m
+[1;32m     80[0m [0;34m[0m[0m
+[1;32m     81[0m     [0;32mdef[0m [0mforward[0m[0;34m([0m[0mself[0m[0;34m,[0m [0mx[0m[0;34m)[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 82[0;31m         [0mdown_proj[0m [0;34m=[0m [0mself[0m[0;34m.[0m[0mdown_proj[0m[0;34m([0m[0mself[0m[0;34m.[0m[0mact_fn[0m[0;34m([0m[0mself[0m[0;34m.[0m[0mgate_proj[0m[0;34m([0m[0mx[0m[0;34m)[0m[0;34m)[0m [0;34m*[0m [0mself[0m[0;34m.[0m[0mup_proj[0m[0;34m([0m[0mx[0m[0;34m)[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m     83[0m         [0;32mreturn[0m [0mdown_proj[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     84[0m [0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py[0m in [0;36m_wrapped_call_impl[0;34m(self, *args, **kwargs)[0m
+[1;32m   1777[0m             [0;32mreturn[0m [0mself[0m[0;34m.[0m[0m_compiled_call_impl[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m  [0;31m# type: ignore[misc][0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1778[0m         [0;32melse[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m-> 1779[0;31m             [0;32mreturn[0m [0mself[0m[0;34m.[0m[0m_call_impl[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m   1780[0m [0;34m[0m[0m
+[1;32m   1781[0m     [0;31m# torchrec tests the code consistency with the following code[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py[0m in [0;36m_call_impl[0;34m(self, *args, **kwargs)[0m
+[1;32m   1788[0m                 [0;32mor[0m [0m_global_backward_pre_hooks[0m [0;32mor[0m [0m_global_backward_hooks[0m[0;34m[0m[0;34m[0m[0m
+[1;32m   1789[0m                 or _global_forward_hooks or _global_forward_pre_hooks):
+[0;32m-> 1790[0;31m             [0;32mreturn[0m [0mforward_call[0m[0;34m([0m[0;34m*[0m[0margs[0m[0;34m,[0m [0;34m**[0m[0mkwargs[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m   1791[0m [0;34m[0m[0m
+[1;32m   1792[0m         [0mresult[0m [0;34m=[0m [0;32mNone[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.12/dist-packages/torch/nn/modules/linear.py[0m in [0;36mforward[0;34m(self, input)[0m
+[1;32m    132[0m         [0mRuns[0m [0mthe[0m [0mforward[0m [0;32mpass[0m[0;34m.[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    133[0m         """
+[0;32m--> 134[0;31m         [0;32mreturn[0m [0mF[0m[0;34m.[0m[0mlinear[0m[0;34m([0m[0minput[0m[0;34m,[0m [0mself[0m[0;34m.[0m[0mweight[0m[0;34m,[0m [0mself[0m[0;34m.[0m[0mbias[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m    135[0m [0;34m[0m[0m
+[1;32m    136[0m     [0;32mdef[0m [0mextra_repr[0m[0;34m([0m[0mself[0m[0;34m)[0m [0;34m->[0m [0mstr[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;31mKeyboardInterrupt[0m: 
